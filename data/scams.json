@@ -1,0 +1,14 @@
+[
+ {"title": "UPI collect request", "how": "You get a 'request' and are told to approve it to receive money.",
+  "signs": "Asks for approval or PIN to get paid.", "do": "Decline. Receiving money never needs your PIN."},
+ {"title": "Fake KYC", "how": "SMS says KYC expired and account will be blocked.",
+  "signs": "Link, urgency, asks for OTP.", "do": "Ignore the link. Contact your bank via its app or card-back number."},
+ {"title": "Fake challan", "how": "Message says a traffic fine is unpaid and gives a link.",
+  "signs": "Unknown link, pressure to pay now.", "do": "Check only on the official government site, typed by you."},
+ {"title": "Job / task scam", "how": "Easy online tasks for daily pay, then a fee or 'deposit'.",
+  "signs": "Telegram groups, upfront payment.", "do": "Never pay to get a job."},
+ {"title": "Digital arrest", "how": "Fake officers say you are linked to a crime and keep you on video call.",
+  "signs": "Threats, secrecy, demand for money.", "do": "Hang up. Call 1930 and tell family."},
+ {"title": "Remote-access fraud", "how": "A fake support agent asks you to install a screen-sharing app.",
+  "signs": "AnyDesk, TeamViewer, QuickSupport.", "do": "Refuse. If installed, uninstall and call your bank."}
+]

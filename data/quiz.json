@@ -1,0 +1,17 @@
+[
+ {"q": "A caller says you must enter your UPI PIN to receive money. What do you do?",
+  "options": ["Enter it", "Hang up: a PIN is only for sending", "Share it with the caller"],
+  "answer": 1, "why": "A UPI PIN is never needed to receive money."},
+ {"q": "Someone claiming to be CBI says you are under 'digital arrest' on video call.",
+  "options": ["It is a scam", "Obey and stay on call", "Pay the fine"],
+  "answer": 0, "why": "No agency arrests people over video call."},
+ {"q": "A stranger asks you to install AnyDesk to 'fix a refund'.",
+  "options": ["Install it", "Refuse: it gives them control of your phone", "Install and share the code"],
+  "answer": 1, "why": "Remote-access apps let scammers see your screen and OTPs."},
+ {"q": "Which link is safest for your bank?",
+  "options": ["Link in an SMS", "Link from a stranger on WhatsApp", "Typing the bank's address or using its official app"],
+  "answer": 2, "why": "Links in messages can be look-alikes."},
+ {"q": "You lost money to online fraud. First step?",
+  "options": ["Wait a week", "Call 1930 and your bank immediately", "Delete the messages"],
+  "answer": 1, "why": "Fast reporting improves the chance of freezing the money."}
+]

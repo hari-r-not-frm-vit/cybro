@@ -1,0 +1,17 @@
+:root{--bg:#141417;--char:#1f1d24;--purple:#8e7a9c;--crimson:#c0183a;--gold:#d4af37;--text:#ece8f0}
+.stApp{background:var(--bg)}
+h1{border-bottom:2px solid var(--gold);padding-bottom:.3rem}
+h2,h3{color:var(--purple)}
+.cy-card{background:var(--char);border:1px solid #2e2a36;border-left:4px solid var(--purple);
+  border-radius:8px;padding:1rem;margin-bottom:.4rem}
+.cy-card:hover{border-left-color:var(--crimson)}
+.cy-card h4{margin:.3rem 0;color:var(--text)}
+.cy-tag{background:var(--crimson);color:#fff;font-size:.7rem;padding:2px 8px;border-radius:99px}
+.cy-meta{color:var(--purple);font-size:.8rem;margin-left:.5rem}
+.cy-gold{color:var(--gold)}
+.cy-hero{background:linear-gradient(135deg,#1f1d24,#3a2d45 60%,#5a1226);
+  border:1px solid var(--gold);border-radius:12px;padding:1.5rem;margin-bottom:1rem}
+.cy-hero h2{color:var(--gold);margin:0}
+.stButton>button{border:1px solid var(--purple);background:var(--char);color:var(--text)}
+.stButton>button:hover{border-color:var(--crimson);color:var(--gold)}
+@media(max-width:640px){.cy-card{padding:.7rem}.cy-hero{padding:1rem}}

@@ -1,0 +1,14 @@
+{
+ "links": [
+  {"name": "National Cyber Crime Reporting Portal", "url": "https://cybercrime.gov.in", "use": "File a cybercrime complaint online."},
+  {"name": "Sanchar Saathi (Dept. of Telecom)", "url": "https://sancharsaathi.gov.in", "use": "Report suspicious calls/messages and check SIMs in your name."}
+ ],
+ "helpline": "1930 (National Cyber Crime Helpline)",
+ "steps": [
+  "Call 1930 immediately, the sooner the better.",
+  "Tell your bank or wallet provider and ask them to block the transaction or card.",
+  "File a complaint on cybercrime.gov.in.",
+  "Keep screenshots, transaction IDs, numbers and links. Do not delete messages.",
+  "Change passwords of affected accounts."
+ ]
+}

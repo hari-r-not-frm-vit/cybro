@@ -1,0 +1,23 @@
+[
+ {"q": "A message says 'Pay Rs 10 to release your parcel' with a link. What do you do?",
+  "options": ["Pay quickly", "Ignore the link, check with the courier's official app", "Forward it to friends"],
+  "answer": 1, "why": "Small-fee parcel links are a common phishing trick."},
+ {"q": "Which is the strongest password?",
+  "options": ["Rahul@123", "purple-tractor-moon-eleven", "qwerty12345"],
+  "answer": 1, "why": "Long random passphrases beat short 'complex' ones."},
+ {"q": "A friend's WhatsApp asks for urgent money. Their number looks new.",
+  "options": ["Send it", "Call them on their usual number first", "Reply asking for UPI ID"],
+  "answer": 1, "why": "Accounts get hijacked or cloned. Verify by another channel."},
+ {"q": "Where should you enter your bank login?",
+  "options": ["Any link in SMS", "The official app or a typed address", "A link from a call"],
+  "answer": 1, "why": "Look-alike sites steal logins."},
+ {"q": "You get an OTP you never requested. What does it mean?",
+  "options": ["Someone may be trying to access your account", "Free reward", "Nothing"],
+  "answer": 0, "why": "Never share it. Consider changing the password."},
+ {"q": "A site says 'Your phone has a virus, call this number'.",
+  "options": ["Call it", "Close the tab, do not call", "Install their cleaner"],
+  "answer": 1, "why": "Fake tech-support pop-ups are scams."},
+ {"q": "Best protection if someone learns your password?",
+  "options": ["Two-step verification", "Longer username", "Nothing helps"],
+  "answer": 0, "why": "A second factor blocks login with only the password."}
+]

@@ -1,0 +1,17 @@
+[
+ {"id": "e1", "from": "alerts@sbi-secure-kyc.xyz", "subject": "KYC expired: account blocked in 24 hrs",
+  "body": "Dear customer, your KYC has expired. Click http://sbi-secure-kyc.xyz/update and enter your OTP to avoid blocking.",
+  "phish": true, "why": "Look-alike domain, urgency, link, and asks for OTP. Banks never do this."},
+ {"id": "e2", "from": "noreply@college.example", "subject": "Timetable updated",
+  "body": "Hi, the semester timetable was updated. Please log in to the college portal you normally use to view it.",
+  "phish": false, "why": "No link, no urgency, no request for secrets. It points you to a portal you already know."},
+ {"id": "e3", "from": "hr@jobs-fastcash.example", "subject": "Part-time job: earn Rs 5000 daily",
+  "body": "Like videos and earn daily. Join our Telegram group. Pay Rs 500 registration fee to start.",
+  "phish": true, "why": "Easy money plus an upfront fee is a classic task scam."},
+ {"id": "e4", "from": "support@bank.example", "subject": "Your monthly statement is ready",
+  "body": "Your statement is available in the bank's mobile app. We will never ask for your PIN or OTP.",
+  "phish": false, "why": "Sends you to the official app and warns against sharing secrets."},
+ {"id": "e5", "from": "officer@cbi-india.example", "subject": "Digital arrest notice",
+  "body": "A parcel in your name has drugs. Stay on video call and transfer Rs 50000 for verification.",
+  "phish": true, "why": "No agency arrests people over video call or asks for money to 'verify'."}
+]
