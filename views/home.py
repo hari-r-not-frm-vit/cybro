@@ -1,4 +1,5 @@
 from core import jagrookta
+from core import jagrookta
 import json
 from datetime import date
 from pathlib import Path
@@ -38,6 +39,10 @@ its = news_items()
 hero("Outsmart every scam.", f"Welcome, {u['name']}. Learn, scan and report cyber fraud, built for India.",
      badge="☠ THINK LIKE AN ATTACKER. DEFEND LIKE A PRO.")
 ticker([i["title"] for i in rank.window(its, "week")[:8]])
+if jagrookta.is_day():
+    st.success("📅 Cyber Jagrookta Diwas today! Share one safety tip with someone.")
+else:
+    st.caption(f"Next Cyber Jagrookta Diwas: {jagrookta.next_day().strftime('%d %b %Y')}")
 if jagrookta.is_day():
     st.success("📅 Cyber Jagrookta Diwas today! Share one safety tip with someone.")
 else:

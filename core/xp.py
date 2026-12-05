@@ -12,6 +12,10 @@ def xp_for(rec):
         return 2
     if k == "pledge":
         return 10
+    if k == "topic":
+        return 2
+    if k == "pledge":
+        return 10
     return 0
 
 def total(records):

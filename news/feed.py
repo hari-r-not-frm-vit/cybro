@@ -7,6 +7,10 @@ from defusedxml import ElementTree as ET
 FEEDS = [
     ("The Hacker News", "https://feeds.feedburner.com/TheHackersNews"),
     ("BleepingComputer", "https://www.bleepingcomputer.com/feed/"),
+    ("Google News: India cyber fraud",
+     "https://news.google.com/rss/search?q=cyber+fraud+India+when:30d&hl=en-IN&gl=IN&ceid=IN:en"),
+    ("Google News: UPI scam",
+     "https://news.google.com/rss/search?q=UPI+scam+OR+digital+arrest+when:30d&hl=en-IN&gl=IN&ceid=IN:en"),
 ]
 MAX_BYTES = 2_000_000
 
