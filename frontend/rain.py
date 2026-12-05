@@ -9,7 +9,8 @@ def html(cols=38):
         delay = -r.uniform(0, dur)
         txt = "<br>".join(r.choice("01") for _ in range(r.randint(22, 40)))
         size = r.choice([12, 14, 16])
-        out.append(f'<div class="rn" style="left:{left:.1f}%;'
+        cls = "rn r" if r.random() < 0.35 else "rn"
+        out.append(f'<div class="{cls}" style="left:{left:.1f}%;'
                    f'animation-duration:{dur:.1f}s;animation-delay:{delay:.1f}s;'
                    f'font-size:{size}px">{txt}</div>')
     return '<div class="rain" aria-hidden="true">' + "".join(out) + "</div>"

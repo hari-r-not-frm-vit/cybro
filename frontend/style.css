@@ -76,3 +76,4 @@ div[role="dialog"]{border:1px solid var(--g);border-radius:12px;background:#0208
 .cy-meta{color:var(--g2);font-size:.78rem;margin-left:.5rem}
 @media(max-width:640px){.hx{padding:1.6rem 1.1rem}.hx-hat{display:none}.hx-title{max-width:100%}.block-container{padding-left:.8rem;padding-right:.8rem}}
 @media(prefers-reduced-motion:reduce){.rn,.hx-hat,.hx-title,.tk>div{animation:none}.rn{display:none}}
+.rn.r{color:rgba(255,43,74,.4);text-shadow:0 0 6px rgba(255,43,74,.7)}

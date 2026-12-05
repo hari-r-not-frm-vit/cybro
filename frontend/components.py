@@ -44,3 +44,4 @@ def card(title, source="", date="", snippet="", tag="INCIDENT"):
     _h(f'<div class="cy-card{top}"><span class="cy-tag">{esc(tag)}</span>'
        f'<span class="cy-meta">{esc(source)} · {esc(date)}</span>'
        f'<h4>{esc(title)}</h4><div>{esc(snippet)}</div></div>')
+from frontend.hat import HAT  # new hat overrides the old one
