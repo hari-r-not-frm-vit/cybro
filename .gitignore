@@ -1,4 +1,5 @@
 .venv/
 cybro.db
-pycache/
+__pycache__/
+.pytest_cache/
 .env
