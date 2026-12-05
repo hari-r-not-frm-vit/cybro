@@ -35,7 +35,7 @@ lv = xp.level(x)
 its = news_items()
 
 hero("Outsmart every scam.", f"Welcome, {u['name']}. Learn, scan and report cyber fraud, built for India.",
-     badge="🛡️ CYBRO · CYBER AWARENESS")
+     badge="☠ THINK LIKE AN ATTACKER. DEFEND LIKE A PRO.")
 ticker([i["title"] for i in rank.window(its, "week")[:8]])
 
 stats([(lv["level"], "Level"), (x, "XP"), (len(recs), "Activities"),
