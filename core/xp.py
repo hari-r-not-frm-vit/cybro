@@ -8,6 +8,10 @@ def xp_for(rec):
         return max(0, min(100, s)) // 2
     if k == "daily":
         return 20 if s == 1 else 0
+    if k == "topic":
+        return 2
+    if k == "pledge":
+        return 10
     return 0
 
 def total(records):
