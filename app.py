@@ -1,6 +1,6 @@
 import streamlit as st
 from core import db, auth, throttle
-from frontend import theme
+from frontend import theme, popup
 
 st.set_page_config(page_title="CYBRO", page_icon="🛡️", layout="wide")
 db.init()
@@ -47,6 +47,8 @@ if "user" not in st.session_state:
     gate()
 else:
     st.sidebar.write(f"👤 {st.session_state.user['name']}")
+    if st.sidebar.button("🎯 Daily challenge"):
+        popup.daily_dialog()
     st.sidebar.button("Logout", on_click=logout)
     nav = st.navigation([
         st.Page("pages/home.py", title="Home", icon="🏠"),

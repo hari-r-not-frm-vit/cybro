@@ -1,4 +1,5 @@
 import html, re
+from datetime import timezone
 from email.utils import parsedate_to_datetime
 from urllib.request import Request, urlopen
 from defusedxml import ElementTree as ET
@@ -40,5 +41,8 @@ def get_items(limit=30):
             continue  # source down: skip
     items.sort(key=lambda x: x["dt"].timestamp() if x["dt"] else 0, reverse=True)
     for i in items:
-        i.pop("dt")
+        dt = i.pop("dt")
+        if dt is not None and dt.tzinfo is None:
+            dt = dt.replace(tzinfo=timezone.utc)
+        i["ts"] = dt.astimezone(timezone.utc).isoformat() if dt else ""
     return items[:limit]

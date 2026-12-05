@@ -1,30 +1,50 @@
+from datetime import datetime
+import pandas as pd
 import streamlit as st
-from news import feed
+from news import service, rank
 from frontend.components import card
 
 @st.cache_data(ttl=900)
 def load():
-    return feed.get_items()
+    return service.refresh()
 
-st.header("🚨 Recent Incidents")
 items = load()
-sel = st.session_state.get("news_sel")
+sel = {i["link"]: i for i in items}.get(st.session_state.get("news_sel"))
+st.header("🚨 Incidents")
 
-if sel is not None and sel < len(items):
-    it = items[sel]
-    if st.button("← Back to incidents"):
+if sel:
+    if st.button("← Back"):
         st.session_state.news_sel = None
         st.rerun()
-    st.subheader(it["title"])
-    st.caption(f"{it['source']} · {it['date']}")
-    st.write(it["summary"] or "No summary provided by the source.")
-    st.link_button("Read full article at source ↗", it["link"])
-    st.caption("Content is from a third-party feed. CYBRO does not verify it.")
-elif not items:
-    st.warning("News sources unavailable right now. Try again later.")
-else:
-    for i, it in enumerate(items):
-        card(it["title"], it["source"], it["date"], it["summary"][:160] + "…")
-        if st.button("Read", key=f"r{i}"):
-            st.session_state.news_sel = i
-            st.rerun()
+    st.subheader(sel["title"])
+    st.caption(f"{sel['source']} · {rank.when(sel['ts'])}")
+    st.write(sel["summary"] or "No summary provided by the source.")
+    st.link_button("Read full article at source ↗", sel["link"])
+    st.caption("Third-party content. CYBRO does not verify it.")
+    st.stop()
+
+if not items:
+    st.warning("No news yet: sources unavailable and nothing stored.")
+    st.stop()
+
+year = datetime.now(rank.IST).year
+df = pd.DataFrame({"Incidents": rank.monthly(items, year)}, index=rank.MONTHS)
+st.subheader(f"Incidents per month, {year}")
+st.bar_chart(df, x_label="Month", y_label="Incidents (news items)", color="#c0183a")
+st.caption("Counts news items CYBRO has collected. Feeds only give recent items, "
+           "so earlier months fill in over time. Top stories are ranked by keyword relevance.")
+
+LABEL = {"today": "Today", "week": "This week", "month": "This month", "year": "This year"}
+wins = {k: rank.window(items, k) for k in rank.KINDS}
+tabs = st.tabs([f"{LABEL[k]} ({len(wins[k])})" for k in rank.KINDS])
+for tab, k in zip(tabs, rank.KINDS):
+    with tab:
+        if not wins[k]:
+            st.caption("No incidents in this period yet.")
+        for n, it in enumerate(wins[k][:25]):
+            card(it["title"], it["source"], rank.when(it["ts"]),
+                 it["summary"][:160] + "…",
+                 tag="TOP STORY" if n == 0 else "INCIDENT")
+            if st.button("Read", key=f"{k}_{n}"):
+                st.session_state.news_sel = it["link"]
+                st.rerun()

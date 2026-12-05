@@ -10,8 +10,9 @@ def hero(title, sub):
         unsafe_allow_html=True)
 
 def card(title, source="", date="", snippet="", tag="INCIDENT"):
+    top = " cy-top" if tag == "TOP STORY" else ""
     st.markdown(
-        f'<div class="cy-card"><span class="cy-tag">{esc(tag)}</span>'
+        f'<div class="cy-card{top}"><span class="cy-tag">{esc(tag)}</span>'
         f'<span class="cy-meta">{esc(source)} · {esc(date)}</span>'
         f'<h4>{esc(title)}</h4><div>{esc(snippet)}</div></div>',
         unsafe_allow_html=True)

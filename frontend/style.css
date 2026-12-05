@@ -1,17 +1,39 @@
-:root{--bg:#141417;--char:#1f1d24;--purple:#8e7a9c;--crimson:#c0183a;--gold:#d4af37;--text:#ece8f0}
-.stApp{background:var(--bg)}
-h1{border-bottom:2px solid var(--gold);padding-bottom:.3rem}
-h2,h3{color:var(--purple)}
-.cy-card{background:var(--char);border:1px solid #2e2a36;border-left:4px solid var(--purple);
-  border-radius:8px;padding:1rem;margin-bottom:.4rem}
-.cy-card:hover{border-left-color:var(--crimson)}
-.cy-card h4{margin:.3rem 0;color:var(--text)}
-.cy-tag{background:var(--crimson);color:#fff;font-size:.7rem;padding:2px 8px;border-radius:99px}
-.cy-meta{color:var(--purple);font-size:.8rem;margin-left:.5rem}
-.cy-gold{color:var(--gold)}
-.cy-hero{background:linear-gradient(135deg,#1f1d24,#3a2d45 60%,#5a1226);
-  border:1px solid var(--gold);border-radius:12px;padding:1.5rem;margin-bottom:1rem}
-.cy-hero h2{color:var(--gold);margin:0}
-.stButton>button{border:1px solid var(--purple);background:var(--char);color:var(--text)}
-.stButton>button:hover{border-color:var(--crimson);color:var(--gold)}
-@media(max-width:640px){.cy-card{padding:.7rem}.cy-hero{padding:1rem}}
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&display=swap');
+:root{--bg:#0f0e12;--char:#1a181f;--purple:#8e7a9c;--purple2:#b9a3c9;--crimson:#c0183a;--gold:#d4af37;--text:#ece8f0}
+html,body,[class*="css"],.stApp{font-family:'Space Grotesk',system-ui,sans-serif}
+.stApp{background:radial-gradient(1200px 600px at 10% -10%,#2a1f33 0%,transparent 60%),
+  radial-gradient(900px 500px at 100% 0%,#3a0f1c 0%,transparent 55%),var(--bg)}
+h1{background:linear-gradient(90deg,var(--gold),var(--crimson));-webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;font-weight:700}
+h2,h3{color:var(--purple2)}
+[data-testid="stSidebar"]{background:linear-gradient(180deg,#1a181f,#120f16);border-right:1px solid #2e2a36}
+[data-testid="stMetric"]{background:var(--char);border:1px solid #2e2a36;border-top:3px solid var(--gold);
+  border-radius:12px;padding:.8rem 1rem}
+[data-testid="stMetricValue"]{color:var(--gold)}
+.stTabs [data-baseweb="tab-list"]{gap:.4rem}
+.stTabs [data-baseweb="tab"]{background:var(--char);border:1px solid #2e2a36;border-radius:99px;padding:.3rem 1rem}
+.stTabs [aria-selected="true"]{border-color:var(--crimson);color:var(--gold)}
+.stTabs [data-baseweb="tab-highlight"],.stTabs [data-baseweb="tab-border"]{display:none}
+.cy-card{background:rgba(31,29,36,.75);backdrop-filter:blur(6px);border:1px solid #2e2a36;
+  border-left:4px solid var(--purple);border-radius:12px;padding:1rem;margin-bottom:.4rem;
+  transition:transform .15s,border-color .15s,box-shadow .15s}
+.cy-card:hover{border-left-color:var(--crimson);transform:translateY(-2px);box-shadow:0 6px 20px #c0183a22}
+.cy-card h4{margin:.4rem 0;color:var(--text)}
+.cy-top{border-left-color:var(--gold);background:linear-gradient(135deg,#2a1f33,#3a0f1c);
+  box-shadow:0 0 24px #d4af3722}
+.cy-tag{background:var(--crimson);color:#fff;font-size:.7rem;padding:2px 8px;border-radius:99px;letter-spacing:.05em}
+.cy-top .cy-tag{background:var(--gold);color:#141417;font-weight:700}
+.cy-meta{color:var(--purple2);font-size:.8rem;margin-left:.5rem}
+.cy-hero{background:linear-gradient(120deg,#1f1d24,#3a2d45,#5a1226,#3a2d45);background-size:300% 300%;
+  animation:flow 12s ease infinite;border:1px solid var(--gold);border-radius:16px;
+  padding:1.8rem;margin-bottom:1rem;box-shadow:0 0 30px #d4af3722}
+.cy-hero h2{color:var(--gold);margin:0;font-size:2rem}
+.cy-hero p{color:var(--text);margin:.3rem 0 0}
+@keyframes flow{0%{background-position:0% 50%}50%{background-position:100% 50%}100%{background-position:0% 50%}}
+.stButton>button,.stLinkButton>a{border:1px solid var(--purple);background:var(--char);color:var(--text);
+  border-radius:10px;transition:all .15s}
+.stButton>button:hover,.stLinkButton>a:hover{border-color:var(--crimson);color:var(--gold);transform:translateY(-1px)}
+.stButton>button[kind="primary"]{background:linear-gradient(90deg,var(--crimson),#8a1030);border:none;color:#fff}
+div[role="dialog"]{border:1px solid var(--gold);border-radius:16px;background:#1a181f}
+@media(max-width:640px){.cy-card{padding:.7rem}.cy-hero{padding:1rem}.cy-hero h2{font-size:1.4rem}}
+@media(prefers-reduced-motion:reduce){.cy-hero{animation:none}.cy-card{transition:none}}
