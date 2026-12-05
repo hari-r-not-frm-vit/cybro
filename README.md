@@ -18,7 +18,7 @@ certificate. Guest mode (session only) and accounts.
 
 ## Layout
 - `app.py` entry, login gate, menu
-- `pages/` screens | `core/` logic (no UI) | `frontend/` theme | `scanner/` | `news/` | `data/` content | `tests/`
+- `views/` screens | `core/` logic (no UI) | `frontend/` theme | `scanner/` | `news/` | `data/` content | `tests/`
 
 ## Config
 `CYBRO_DB` path to the SQLite file (default `cybro.db`). See `.env.example`.

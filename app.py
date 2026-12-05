@@ -55,17 +55,17 @@ else:
         popup.daily_dialog()
     st.sidebar.button("Logout", on_click=logout)
     nav = st.navigation([
-        st.Page("pages/home.py", title="Home", icon="🏠"),
-        st.Page("pages/daily.py", title="Daily", icon="📅"),
-        st.Page("pages/scanner.py", title="Scanner", icon="🔍"),
-        st.Page("pages/news.py", title="Incidents", icon="🚨"),
-        st.Page("pages/inbox_sim.py", title="Inbox Simulator", icon="📧"),
-        st.Page("pages/password.py", title="Password Check", icon="🔑"),
-        st.Page("pages/scam_shield.py", title="Scam Shield", icon="🛡️"),
-        st.Page("pages/quiz.py", title="Quiz", icon="🧠"),
-        st.Page("pages/guides.py", title="Guides", icon="📚"),
-        st.Page("pages/report.py", title="Report", icon="📣"),
-        st.Page("pages/progress.py", title="Progress", icon="🏆"),
-        st.Page("pages/certificate.py", title="Certificate", icon="🎓"),
+        st.Page("views/home.py", title="Home", icon="🏠"),
+        st.Page("views/daily.py", title="Daily", icon="📅"),
+        st.Page("views/scanner.py", title="Scanner", icon="🔍"),
+        st.Page("views/news.py", title="Incidents", icon="🚨"),
+        st.Page("views/inbox_sim.py", title="Inbox Simulator", icon="📧"),
+        st.Page("views/password.py", title="Password Check", icon="🔑"),
+        st.Page("views/scam_shield.py", title="Scam Shield", icon="🛡️"),
+        st.Page("views/quiz.py", title="Quiz", icon="🧠"),
+        st.Page("views/guides.py", title="Guides", icon="📚"),
+        st.Page("views/report.py", title="Report", icon="📣"),
+        st.Page("views/progress.py", title="Progress", icon="🏆"),
+        st.Page("views/certificate.py", title="Certificate", icon="🎓"),
     ])
     nav.run()
