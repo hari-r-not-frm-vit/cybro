@@ -19,3 +19,15 @@ def search(ts, q="", cat=""):
             continue
         out.append(t)
     return sorted(out, key=lambda t: t["title"].lower())
+
+def detail(tid):
+    d = content.load("details.json")
+    x = d.get(tid) if isinstance(d, dict) else None
+    if not isinstance(x, dict) or not {"detail", "example", "check"} <= x.keys():
+        return None
+    c = x["check"]
+    if (not isinstance(c, dict) or not {"q", "options", "answer", "why"} <= c.keys()
+            or not isinstance(c["answer"], int)
+            or not 0 <= c["answer"] < len(c["options"])):
+        return None
+    return x

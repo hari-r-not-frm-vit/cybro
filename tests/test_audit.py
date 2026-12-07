@@ -75,7 +75,7 @@ def test_feed_one_source_down(monkeypatch):
         return [{"title": "t", "link": "https://a.example", "summary": "",
                  "source": src, "dt": datetime(2026, 12, 1, tzinfo=timezone.utc), "date": ""}]
     monkeypatch.setattr(feed, "_fetch", f)
-    assert len(feed.get_items()) == 1
+    assert len(feed.get_items()) == len(feed.FEEDS) - 1
 
 def test_feed_malformed_xml(monkeypatch):
     monkeypatch.setattr(feed, "urlopen", lambda req, timeout=0: Fake(b"<rss><item>"))

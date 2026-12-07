@@ -1,0 +1,23 @@
+{
+ "upi": {
+  "detail": "UPI moves money between bank accounts using a PIN only you know. The key rule: you enter your PIN to SEND money or check a balance, never to RECEIVE. Scammers send a collect request that looks like a payment to you, then say it is a refund or a buyer's payment and ask you to approve it. Approving it takes money out of your account. Another trick is a call saying money was sent to you by mistake and asking you to send it back, when the first deposit was part of the scam. Always read the screen: if it says Pay or asks for your PIN, money is leaving.",
+  "example": "Asha lists a sofa for sale. A buyer says he sent too much and sends a request for 5,000 rupees to fix it. Her app shows Pay 5,000 to Ravi. She declines and blocks him.",
+  "check": {"q": "A buyer says: approve the request on your app to receive my payment. What is true?",
+   "options": ["Approving receives money", "Approving sends money out, so decline it", "Entering your PIN confirms receipt"],
+   "answer": 1, "why": "Receiving money never needs approval or a PIN. A request is a demand for money."}
+ },
+ "digarrest": {
+  "detail": "In a digital arrest scam, callers pose as police, CBI, customs or courier staff. They say a parcel in your name has illegal items or that your identity is linked to a crime. They move you to a video call, tell you to stay on it and tell nobody, and may show fake uniforms, ID cards or court papers. Then they say you can clear your name by transferring money to a safe or verification account. Digital arrest is not a legal process: agencies do not arrest people over video calls or take payments to close a case. The scam works through fear and isolation. Hanging up and talking to family breaks it.",
+  "example": "Karan gets a call about a parcel with banned items. A man in uniform on video says he must stay on camera and move his savings for verification. Karan hangs up, tells his father and calls 1930.",
+  "check": {"q": "On a video call, a CBI officer says stay on camera and transfer money to a verification account. Best action?",
+   "options": ["Comply to avoid arrest", "Hang up, tell family, call 1930", "Ask for his badge number and keep talking"],
+   "answer": 1, "why": "Real agencies do not demand money on video calls. Ending the call and telling someone breaks the scam."}
+ },
+ "phishing": {
+  "detail": "Phishing is a message built to make you act before you think: click a link, open a file or share a login. It copies real brands. Check four things: the sender address (not only the display name), the real domain in the link, the tone (urgency, threats, prizes) and the ask (login, OTP, payment, install). The real domain is the part just before the first single slash. In sbi.co.in.secure-login.xyz/verify the real domain is secure-login.xyz, not SBI. The padlock only means the connection is encrypted, not that the site is honest. When unsure, do not use the message's link: open the official app or type the address yourself.",
+  "example": "An email says your account is locked and links to sbi.co.in.secure-login.xyz. The words sbi.co.in come first, but the real domain at the end belongs to someone else.",
+  "check": {"q": "Which link really belongs to a bank whose site is sbi.co.in?",
+   "options": ["sbi.co.in.secure-login.xyz", "secure-login.xyz/sbi.co.in", "www.sbi.co.in"],
+   "answer": 2, "why": "Read the domain just before the first single slash. Only www.sbi.co.in ends in sbi.co.in."}
+ }
+}
