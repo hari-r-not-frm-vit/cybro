@@ -1,0 +1,50 @@
+import io, shutil
+from PIL import Image
+
+MAX_BYTES = 3_000_000
+MAX_PIXELS = 12_000_000
+MAX_CHARS = 5000
+FORMATS = {"PNG", "JPEG", "WEBP"}
+Image.MAX_IMAGE_PIXELS = MAX_PIXELS
+
+def available():
+    try:
+        import pytesseract  # noqa: F401
+    except ImportError:
+        return False
+    return shutil.which("tesseract") is not None
+
+def check(data):
+    """Return an error string, or None if the bytes are an acceptable image."""
+    if not isinstance(data, (bytes, bytearray)) or not data:
+        return "No image received."
+    if len(data) > MAX_BYTES:
+        return "Image too large (max 3 MB)."
+    try:
+        img = Image.open(io.BytesIO(data))
+        if img.format not in FORMATS:
+            return "Use a PNG, JPG or WEBP image."
+        if img.width * img.height > MAX_PIXELS:
+            return "Image resolution too high."
+        img.verify()
+    except Exception:
+        return "That file is not a valid image."
+    return None
+
+def extract(data):
+    """Return (text, error). Image stays in memory, never saved."""
+    err = check(data)
+    if err:
+        return None, err
+    if not available():
+        return None, "OCR is not installed on this server."
+    import pytesseract
+    try:
+        img = Image.open(io.BytesIO(data)).convert("L")
+        if img.width < 1000:
+            img = img.resize((img.width * 2, img.height * 2))
+        text = pytesseract.image_to_string(img, timeout=20)
+    except Exception:
+        return None, "Could not read the image."
+    text = text.replace("\x00", "").strip()[:MAX_CHARS]
+    return (text, None) if text else (None, "No text found in the image.")
