@@ -1,3 +1,5 @@
 streamlit>=1.36
 defusedxml
 pandas
+pillow
+pytesseract
