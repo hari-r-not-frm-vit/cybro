@@ -1,0 +1,110 @@
+[
+ {
+  "id": "twofa",
+  "cat": "Devices and accounts",
+  "icon": "🔐",
+  "title": "Two-step verification",
+  "what": "A second check, such as an app code or fingerprint, on top of your password, so a stolen password alone is not enough.",
+  "signs": "Accounts that need only a password, or a caller asking you to read out a login code.",
+  "do": "Turn it on for email, banking and social apps. Prefer an authenticator app over SMS. Never share a code with anyone."
+ },
+ {
+  "id": "updates",
+  "cat": "Devices and accounts",
+  "icon": "🔄",
+  "title": "Software updates",
+  "what": "Updates close security holes that attackers already know about. Putting them off leaves the door open.",
+  "signs": "An update waiting for weeks, or a phone or laptop that no longer receives updates.",
+  "do": "Turn on automatic updates for the system and apps. Replace devices that are no longer supported. Update only from settings or official stores, never from a pop-up link."
+ },
+ {
+  "id": "backup",
+  "cat": "Devices and accounts",
+  "icon": "💾",
+  "title": "Backups",
+  "what": "A second copy of your photos, documents and chats, so ransomware, theft or a broken phone does not wipe everything out.",
+  "signs": "Your only copy of important files sits on one phone or laptop.",
+  "do": "Keep 3 copies on 2 kinds of storage, with 1 off-site or offline. Turn on cloud backup and test a restore now and then. Unplug the backup drive when finished."
+ },
+ {
+  "id": "pwmanager",
+  "cat": "Devices and accounts",
+  "icon": "🗝️",
+  "title": "Password managers",
+  "what": "An app that makes and stores a different strong password for every account behind one master password.",
+  "signs": "The same password on many sites, passwords kept in notes or chats, easy patterns like name plus birth year.",
+  "do": "Use a reputable manager with a long master passphrase and two-step verification. Change any password you have reused."
+ },
+ {
+  "id": "permissions",
+  "cat": "Devices and accounts",
+  "icon": "🎛️",
+  "title": "App permissions",
+  "what": "Apps ask for contacts, camera, location or SMS. Bad apps use that access to spy, harass or steal OTPs.",
+  "signs": "A torch or game app asking for contacts or SMS, a loan app asking for your gallery.",
+  "do": "Allow only what the app needs, choose while using the app, review permissions every few months and delete apps you no longer use."
+ },
+ {
+  "id": "simswap",
+  "cat": "Devices and accounts",
+  "icon": "📶",
+  "title": "SIM swap fraud",
+  "what": "A criminal gets a duplicate SIM in your name, then receives your OTPs and takes over bank and messaging accounts.",
+  "signs": "Your phone suddenly loses signal, you get SIM-change messages you did not ask for, or OTPs you did not request.",
+  "do": "From another phone, call your mobile operator and then your bank right away. Never share SIM details or operator codes. Report on 1930."
+ },
+ {
+  "id": "juicejack",
+  "cat": "Attacks",
+  "icon": "🔌",
+  "title": "Juice jacking",
+  "what": "Public charging points or borrowed cables can be rigged to copy data or install malware when you plug in.",
+  "signs": "Free charging kiosks at stations and airports, unknown cables, a prompt asking to trust the device or allow data transfer.",
+  "do": "Carry your own charger and use a normal socket, or a power-only cable. If a data or trust prompt appears, say no."
+ },
+ {
+  "id": "fakeapk",
+  "cat": "Attacks",
+  "icon": "📦",
+  "title": "Fake apps and APK files",
+  "what": "Apps sent by link or chat, posing as a bank, challan, delivery or government service, that read your SMS and take over your phone.",
+  "signs": "A file ending in .apk, a request to allow installs from unknown sources, a message about a challan, KYC or parcel.",
+  "do": "Install apps only from the Play Store or App Store. Never open APK files sent in chats. If you did, uninstall it, switch on flight mode, call your bank and report on 1930."
+ },
+ {
+  "id": "fakesite",
+  "cat": "Attacks",
+  "icon": "🌐",
+  "title": "Fake websites",
+  "what": "Copies of real shopping, bank or government sites that steal logins and card details.",
+  "signs": "A web address with a small misspelling, prices that are too good, payment only by UPI to a personal account.",
+  "do": "Type the address yourself or use the official app and never log in from a message link. A padlock alone does not prove a site is genuine. Report fake sites at cybercrime.gov.in."
+ },
+ {
+  "id": "stalkerware",
+  "cat": "Attacks",
+  "icon": "👁️",
+  "title": "Spyware and stalkerware",
+  "what": "Hidden apps that secretly track your location, messages and calls, often installed by someone who has access to your phone.",
+  "signs": "Fast battery drain, unusual data use, an unknown app with admin rights, someone who knows things they should not.",
+  "do": "Check your app list and device-admin settings and keep the phone updated. If you feel unsafe, use another device to reach a trusted person or police on 112 before removing anything. Reset the phone as a last resort."
+ },
+ {
+  "id": "socialprivacy",
+  "cat": "Privacy and law",
+  "icon": "🙈",
+  "title": "Social media privacy",
+  "what": "Public posts, photos and location tags let scammers and stalkers build a picture of you and your family.",
+  "signs": "A public profile, location on every photo, birthday and workplace visible, requests from strangers.",
+  "do": "Set accounts to private, turn off location tagging, remove unknown followers and think before posting travel or children's photos."
+ },
+ {
+  "id": "breach",
+  "cat": "Privacy and law",
+  "icon": "🗄️",
+  "title": "Data breaches",
+  "what": "A company's customer data is stolen or leaked, exposing emails, phone numbers and passwords that are later used in targeted scams.",
+  "signs": "A breach notice from a company, scam calls that quote your real details, unexpected login alerts.",
+  "do": "Change the password on that site and anywhere you reused it, turn on two-step verification, watch your statements and check your email at haveibeenpwned.com."
+ }
+]

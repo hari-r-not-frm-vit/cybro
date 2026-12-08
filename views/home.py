@@ -22,12 +22,12 @@ def news_items():
     return service.refresh()
 
 FEATS = [
-    ("🔍", "Scam Scanner", "Paste a suspicious message. Get a risk score and every red flag explained.", "views/scanner.py"),
-    ("📧", "Inbox Simulator", "Spot the phishing email. Practice on realistic fictional inboxes.", "views/inbox_sim.py"),
-    ("🔑", "Password Check", "Test password strength locally. Nothing saved or sent.", "views/password.py"),
-    ("🛡️", "India Scam Shield", "UPI, KYC, challan, digital arrest. Learn how each scam works.", "views/scam_shield.py"),
-    ("🧠", "Quiz", "Test yourself and earn XP, levels and badges.", "views/quiz.py"),
-    ("📣", "Report Fraud", "Lost money? Exact steps and official channels. Call 1930.", "views/report.py"),
+    ("scanner", "Scam Scanner", "Paste a suspicious message. Get a risk score and every red flag explained.", "views/scanner.py"),
+    ("inbox", "Inbox Simulator", "Spot the phishing email. Practice on realistic fictional inboxes.", "views/inbox_sim.py"),
+    ("password", "Password Check", "Test password strength locally. Nothing saved or sent.", "views/password.py"),
+    ("shield", "India Scam Shield", "UPI, KYC, challan, digital arrest. Learn how each scam works.", "views/scam_shield.py"),
+    ("quiz", "Quiz", "Test yourself and earn XP, levels and badges.", "views/quiz.py"),
+    ("report", "Report Fraud", "Lost money? Exact steps and official channels. Call 1930.", "views/report.py"),
 ]
 
 u = st.session_state.user

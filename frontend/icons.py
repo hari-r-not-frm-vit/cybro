@@ -24,6 +24,8 @@ def _read(name):
         s = (IMG / f"{name}.svg").read_text(encoding="utf-8")
     except OSError:
         return None
+    s = " ".join(s.split())
+    s = " ".join(s.split())
     return s if s.lstrip().startswith("<svg") and "<script" not in s.lower() else None
 
 def svg(tid, cat=""):
@@ -34,5 +36,8 @@ def names():
 
 def icon(key, size=28):
     s = _read(PAGES.get(key, key)) or FALLBACK
-    return (f'<span style="display:inline-block;width:{int(size)}px;height:{int(size)}px;color:#00ff41;'
-            f'vertical-align:middle;filter:drop-shadow(0 0 5px #00ff41)">{s}</span>')
+    s = s.replace("<svg ", f'<svg width="{int(size)}" height="{int(size)}" ', 1)
+    return (
+        f'<span style="display:inline-block;width:{int(size)}px;height:{int(size)}px;color:#00ff41;'
+        f'vertical-align:middle;filter:drop-shadow(0 0 5px #00ff41)">{s}</span>'
+    )

@@ -30,7 +30,9 @@ def stats(tiles):
     _h(f'<div class="stg">{t}</div>')
 
 def feature(icon, title, desc):
-    _h(f'<div class="ft"><div class="ft-i">{esc(icon)}</div>'
+    from frontend.icons import icon as _ic
+    ic = _ic(icon, 30) if icon.isascii() else esc(icon)
+    _h(f'<div class="ft"><div class="ft-i">{ic}</div>'
        f'<h4>{esc(title)}</h4><p>{esc(desc)}</p></div>')
 
 def ticker(titles):

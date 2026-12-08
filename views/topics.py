@@ -1,5 +1,6 @@
 import streamlit as st
 from core import topics, track
+from frontend.icons import svg
 
 u = st.session_state.user
 ts = topics.all_topics()
@@ -17,6 +18,7 @@ res = topics.search(ts, q, cat)
 st.caption(f"{len(res)} topic(s) | read {len(read)}/{len(ts)}")
 for t in res:
     with st.expander(("✅ " if t["id"] in read else "") + t["title"]):
+        st.markdown(f'<div style="width:56px;height:56px;color:#00ff41">{svg(t["id"], t["cat"])}</div>', unsafe_allow_html=True)
         st.caption(t["cat"])
         st.write(f"**What it is:** {t['what']}")
         st.write(f"**Warning signs:** {t['signs']}")
