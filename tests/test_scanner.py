@@ -60,3 +60,21 @@ def test_never_fetches(monkeypatch):
     monkeypatch.setattr(urllib.request, "urlopen", boom)
     monkeypatch.setattr(socket, "socket", boom)
     analyze("click http://evil.xyz now")
+
+def test_wrapped_lines_still_match():
+    r = analyze("Please work from\nhome and earn\ndaily, join Telegram group")
+    assert any(f["flag"] == "Job / task scam" for f in r["findings"])
+
+def test_ocr_style_job_scam_not_low():
+    msg = ("been shortlisted for a job\nbriefing with our company.\nThe role pays $75/hour and\n"
+           "allows you to work from\nhome and choose your own\nhours. Are you interested?")
+    r = analyze(msg)
+    assert r["category"] in ("High", "Critical")
+
+def test_structural_phishing_email():
+    msg = ("important (re: Student Christmas Market) RYAN K <bil0063@bilborough.ac.uk> "
+           "To: Academic Associate <academicassociate@cardiffmet.ac.uk> View message")
+    r = analyze(msg)
+    flags = {f["flag"] for f in r["findings"]}
+    assert {"Hidden-link button", "Fake reply subject", "Sender and recipient differ"} <= flags
+    assert r["category"] in ("Medium", "High", "Critical")

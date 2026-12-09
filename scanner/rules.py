@@ -29,4 +29,10 @@ RULES = [
   "You cannot win a contest you never entered."),
  ("Click / verify", R(r"((click|tap|open).{0,20}(link|below)|verify (your )?(account|identity|details))"), 10,
   "Pushes you to a link to 'verify'."),
+ ("Unsolicited job offer", R(r"(shortlisted|job briefing|selected for (a |the )?(job|role|position)|(\$|usd ?)\d+ ?(/|per|an) ?(hour|hr|day)|\d+ ?(usd|dollars?) ?(/|per|an) ?(hour|hr|day)|choose your own hours|flexible hours|no experience (needed|required)|are you interested)"), 25,
+  "Unexpected offers with high pay for easy remote work are a common job-scam opening."),
+ ("Hidden-link button", R(r"\b(view|open|read|access|download|review) (the |your )?(message|document|file|invoice|attachment|voicemail|shared file)\b"), 15,
+  "Buttons like 'View message' hide the real link. Check where it goes before clicking."),
+ ("Fake reply subject", R(r"\b(important|urgent|action required|attention)\b\s*[\(\[:-]*\s*(re|fwd?)\s*:"), 15,
+  "A fake 'Re:' makes a message look like part of an earlier conversation."),
 ]

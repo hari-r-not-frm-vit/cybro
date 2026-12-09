@@ -9,7 +9,7 @@ def show(r):
     st.metric("Risk score", f"{r['score']}/100", r["category"], delta_color="off")
     st.progress(r["score"] / 100)
     if not r["findings"]:
-        st.success("No known warning signs found. Stay careful anyway.")
+        st.success("No known scam patterns matched. That does not mean the message is safe.")
     for f in r["findings"]:
         st.markdown(f"**⚠ {f['flag']}**")
         st.caption(f["why"])

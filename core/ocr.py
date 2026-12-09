@@ -1,3 +1,7 @@
+import os
+# OCR-safe env
+os.environ.setdefault("OMP_THREAD_LIMIT", "1")
+import io
 import io, shutil
 from PIL import Image
 
@@ -43,8 +47,8 @@ def extract(data):
         img = Image.open(io.BytesIO(data)).convert("L")
         if img.width < 1000:
             img = img.resize((img.width * 2, img.height * 2))
-        text = pytesseract.image_to_string(img, timeout=20)
-    except Exception:
-        return None, "Could not read the image."
+        text = pytesseract.image_to_string(img, config="--psm 6", timeout=30)
+    except Exception as e:
+        return None, "Could not read the image: " + type(e).__name__ + " " + str(e)[:120]
     text = text.replace("\x00", "").strip()[:MAX_CHARS]
     return (text, None) if text else (None, "No text found in the image.")

@@ -1,3 +1,9 @@
+import re
+import os
+# OCR-safe env
+os.environ.setdefault("OMP_THREAD_LIMIT", "1")
+import io
+from PIL import Image
 from scanner.rules import RULES
 from scanner import safe_url
 
@@ -17,12 +23,16 @@ def analyze(text):
         return {"error": "Paste a message first."}
     if len(text) > MAX_LEN:
         return {"error": f"Too long (max {MAX_LEN} characters)."}
-    text = text.replace("\x00", "")
+    text = " ".join(text.replace("\x00", "").split())
     findings, score = [], 0
     for flag, rx, w, why in RULES:
         if rx.search(text):
             findings.append({"flag": flag, "why": why})
             score += w
+    doms = {d.lower() for d in re.findall(r"[\w.+-]+@([\w-]+(?:\.[\w-]+)+)", text)}
+    if len(doms) >= 2:
+        findings.append({"flag": "Sender and recipient differ", "why": "Addresses from different organisations appear. Check the sender is who they claim to be."})
+        score += 10
     urls = safe_url.extract(text)
     link_score = 0
     for u in urls:
