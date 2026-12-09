@@ -50,5 +50,5 @@ def extract(data):
         text = pytesseract.image_to_string(img, config="--psm 6", timeout=30)
     except Exception as e:
         return None, "Could not read the image: " + type(e).__name__ + " " + str(e)[:120]
-    text = text.replace("\x00", "").strip()[:MAX_CHARS]
+    text = pytesseract.image_to_string(img, config="--psm 6", timeout=30).strip()[:MAX_CHARS]
     return (text, None) if text else (None, "No text found in the image.")

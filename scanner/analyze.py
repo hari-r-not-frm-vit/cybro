@@ -4,7 +4,9 @@ import os
 os.environ.setdefault("OMP_THREAD_LIMIT", "1")
 import io
 from PIL import Image
-from scanner.rules import RULES
+from scanner.rules import RULES as _R
+from scanner.rules_in import RULES_IN
+RULES = _R + RULES_IN
 from scanner import safe_url
 
 MAX_LEN = 5000
@@ -25,8 +27,10 @@ def analyze(text):
         return {"error": f"Too long (max {MAX_LEN} characters)."}
     text = " ".join(text.replace("\x00", "").split())
     findings, score = [], 0
+    seen = set()
     for flag, rx, w, why in RULES:
-        if rx.search(text):
+        if flag not in seen and rx.search(text):
+            seen.add(flag)
             findings.append({"flag": flag, "why": why})
             score += w
     doms = {d.lower() for d in re.findall(r"[\w.+-]+@([\w-]+(?:\.[\w-]+)+)", text)}
