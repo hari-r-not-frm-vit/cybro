@@ -1,0 +1,9 @@
+nohup: ignoring input
+2026-12-09 23:21:39.377 Uvicorn server started on 127.0.0.1:8501
+
+  You can now view your Streamlit app in your browser.
+
+  URL: http://127.0.0.1:8501
+
+  Detected WSL. Using poll-based file watching for better compatibility. To force watchdog, set server.fileWatcherType = "watchdog".
+gio: http://127.0.0.1:8501: Operation not supported

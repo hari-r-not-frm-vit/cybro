@@ -1,4 +1,5 @@
 import streamlit as st
+from frontend.translate import t
 from core import db, auth, throttle
 from frontend import theme, popup
 from frontend.components import hero
@@ -55,21 +56,21 @@ else:
         popup.daily_dialog()
     st.sidebar.button("Logout", on_click=logout)
     nav = st.navigation([
-        st.Page("views/home.py", title="Home", icon="🏠"),
+        st.Page("views/home.py", title=t("Home"), icon="🏠"),
         st.Page("views/daily.py", title="Daily", icon="📅"),
         st.Page("views/scanner.py", title="Scanner", icon="🔍"),
         st.Page("views/news.py", title="Incidents", icon="🚨"),
-        st.Page("views/inbox_sim.py", title="Inbox Simulator", icon="📧"),
-        st.Page("views/password.py", title="Password Check", icon="🔑"),
+        st.Page("views/inbox_sim.py", title=t("Inbox Simulator"), icon="📧"),
+        st.Page("views/password.py", title=t("Password Check"), icon="🔑"),
         st.Page("views/scam_shield.py", title="Scam Shield", icon="🛡️"),
         st.Page("views/topics.py", title="Topics A-Z", icon="📖"),
         st.Page("views/tutor.py", title="AI Tutor", icon="🤖"),
-        st.Page("views/pledge.py", title="Pledge", icon="✍️"),
-        st.Page("views/resources.py", title="Resources", icon="🔗"),
-        st.Page("views/quiz.py", title="Quiz", icon="🧠"),
-        st.Page("views/guides.py", title="Guides", icon="📚"),
+        st.Page("views/pledge.py", title=t("Pledge"), icon="✍️"),
+        st.Page("views/resources.py", title=t("Resources"), icon="🔗"),
+        st.Page("views/quiz.py", title=t("Quiz"), icon="🧠"),
+        st.Page("views/guides.py", title=t("Guides"), icon="📚"),
         st.Page("views/report.py", title="Report", icon="📣"),
-        st.Page("views/progress.py", title="Progress", icon="🏆"),
-        st.Page("views/certificate.py", title="Certificate", icon="🎓"),
+        st.Page("views/progress.py", title=t("Progress"), icon="🏆"),
+        st.Page("views/certificate.py", title=t("Certificate"), icon="🎓"),
     ])
     nav.run()

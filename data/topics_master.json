@@ -1,0 +1,754 @@
+[
+ {
+  "id": "aeps-scams",
+  "cat": "Payments",
+  "title": "AePS Scams",
+  "what": "Aadhaar Enabled Payment System (AePS) allows banking through fingerprint authentication. Scammers clone fingerprints or trick people into using their fingerprints on a device to steal money.",
+  "signs": "Someone asks you to place your thumb on a biometric device for a 'government scheme' or 'KYC update', or you receive money without your knowledge.",
+  "do": "Never authenticate a transaction you did not initiate. Check your bank SMS alerts. If you lose money, report to 1930 immediately."
+ },
+ {
+  "id": "antivirus",
+  "cat": "Devices and accounts",
+  "title": "Antivirus Software",
+  "what": "Software that detects and removes malware, viruses, and ransomware from your device.",
+  "signs": "A device running slowly, pop-ups claiming you have a virus, or a fake antivirus popping up asking for payment.",
+  "do": "Install a reputable antivirus. Do not click pop-up ads claiming your phone is infected. Keep the software updated."
+ },
+ {
+  "id": "atm-security",
+  "cat": "Payments",
+  "title": "ATM Security",
+  "what": "Protecting your ATM card and PIN from skimmers (devices that copy card data) and shoulder surfers.",
+  "signs": "Loose card slots, strange attachments on the ATM, people standing too close, or someone offering to 'help' you.",
+  "do": "Cover the keypad when entering your PIN. Check the card slot for tampering. Never let a stranger help you at an ATM."
+ },
+ {
+  "id": "baiting",
+  "cat": "Attacks",
+  "title": "Baiting",
+  "what": "Leaving a physical or digital trap (like a USB drive labeled 'Salary Details') hoping a victim plugs it in, infecting their computer.",
+  "signs": "Finding a random USB drive or CD, or seeing a free download for expensive software.",
+  "do": "Never plug in unknown USB drives. Only download software from official websites or stores."
+ },
+ {
+  "id": "cyber-bullying",
+  "cat": "Personal safety",
+  "title": "Cyber Bullying",
+  "what": "Using digital platforms to harass, threaten, or humiliate someone.",
+  "signs": "Receiving abusive messages, being excluded from groups, fake profiles mocking you, or threats online.",
+  "do": "Do not engage. Take screenshots as evidence. Block and report the user. Tell a trusted adult or report to the cyber police."
+ },
+ {
+  "id": "digital-arrest",
+  "cat": "Calls and impersonation",
+  "title": "Digital Arrest Scam",
+  "what": "Scammers pose as police or CBI, showing fake uniforms on a video call, claiming you are involved in a crime and demanding money to 'clear your name'.",
+  "signs": "A video call from a 'police officer', threats of immediate arrest, demands to stay on the call, and requests to transfer money to a 'safe account'.",
+  "do": "Hang up immediately. Real police never arrest people over video calls or demand money to close cases. Call 1930."
+ },
+ {
+  "id": "phishing",
+  "cat": "Attacks",
+  "title": "Phishing",
+  "what": "Fake emails, SMS, or websites that look like real companies, designed to steal your passwords, OTPs, or card details.",
+  "signs": "Urgent language ('Account blocked!'), spelling errors, strange sender addresses, and links that don't match the official website.",
+  "do": "Never click links in messages. Type the website address yourself. Banks never ask for PINs or OTPs via email or SMS."
+ },
+ {
+  "id": "otp-scam",
+  "cat": "Calls and impersonation",
+  "title": "OTP Scams",
+  "what": "Tricking you into sharing the One-Time Password (OTP) sent to your phone, which scammers use to authorize transactions.",
+  "signs": "Someone calls claiming to be from the bank, a delivery agent, or a buyer and asks you to read out the OTP.",
+  "do": "Never share your OTP with anyone, not even someone claiming to be from the bank. OTPs are like your password."
+ },
+ {
+  "id": "ransomware",
+  "cat": "Attacks",
+  "title": "Ransomware",
+  "what": "Malware that locks your files or device and demands payment (ransom) to unlock them.",
+  "signs": "Files suddenly have strange extensions, you can't open files, and a message appears demanding Bitcoin.",
+  "do": "Do not pay the ransom. Disconnect from the internet. Report to the cyber police. Restore from a backup if available."
+ },
+ {
+  "id": "sextortion",
+  "cat": "Personal safety",
+  "title": "Beware of Online Sextortion",
+  "what": "Scammers trick you into sharing intimate images or videos, then threaten to publish them unless you pay money.",
+  "signs": "Someone you met online quickly asks for intimate photos, or a stranger suddenly claims to have your private videos.",
+  "do": "Never share intimate images online. If threatened, do not pay. Take screenshots, block the person, and report to the police."
+ },
+ {
+  "id": "courier-scams",
+  "cat": "Calls and impersonation",
+  "title": "Courier Scams",
+  "what": "Scammers call pretending to be from a courier company (like FedEx or DHL) claiming a parcel in your name contains illegal items like drugs or fake passports.",
+  "signs": "A call saying your parcel was seized by customs, a demand to talk to 'police' over a video call, or a request to pay a fine.",
+  "do": "Hang up. Courier companies do not call the police for you. If you didn't send a parcel, there is no parcel. Report to 1930."
+ },
+ {
+  "id": "cyber-ethics",
+  "cat": "Privacy and law",
+  "title": "Cyber Ethics",
+  "what": "Doing the right thing online. It means respecting others' privacy, not hacking, not spreading fake news, and treating people with respect.",
+  "signs": "Forwarding unverified messages, using someone else's Wi-Fi without permission, or downloading pirated software.",
+  "do": "Verify before you share. Treat people online as you would in real life. Respect copyright and privacy."
+ },
+ {
+  "id": "cyber-flashing",
+  "cat": "Personal safety",
+  "title": "Cyber Flashing",
+  "what": "Sending unsolicited explicit images to someone, often via AirDrop, Bluetooth, or social media DMs.",
+  "signs": "Receiving an image request or explicit photo from a stranger, or a random Bluetooth pairing request.",
+  "do": "Do not engage. Take a screenshot, block the sender, and report the profile to the platform immediately."
+ },
+ {
+  "id": "cyber-laws-india",
+  "cat": "Privacy and law",
+  "title": "Cyber Laws in India",
+  "what": "The Information Technology Act, 2000, and other laws that protect users and punish cybercrimes like hacking, identity theft, and cyberstalking.",
+  "signs": "You or someone you know is a victim of online fraud, harassment, or data theft.",
+  "do": "Report crimes at cybercrime.gov.in or call 1930 for financial fraud. Keep evidence (screenshots) ready."
+ },
+ {
+  "id": "cyber-stalking",
+  "cat": "Personal safety",
+  "title": "Cyber Stalking",
+  "what": "Repeatedly following, messaging, or monitoring someone online in a way that makes them feel unsafe.",
+  "signs": "Someone constantly checking your location, creating fake profiles to message you, or sending unwanted gifts or threats.",
+  "do": "Do not respond. Strengthen your privacy settings. Document everything and report to the police."
+ },
+ {
+  "id": "data-security",
+  "cat": "Devices and accounts",
+  "title": "Data Security",
+  "what": "Protecting your personal information (photos, documents, passwords) from unauthorized access or theft.",
+  "signs": "Using the same password everywhere, keeping sensitive files on public computers, or not locking your phone.",
+  "do": "Use strong passwords, turn on 2FA, encrypt sensitive files, and avoid using public Wi-Fi for banking."
+ },
+ {
+  "id": "debit-credit-cards",
+  "cat": "Payments",
+  "title": "Debit and Credit Cards",
+  "what": "Payment cards that can be cloned or skimmed. Credit cards use borrowed money, while debit cards use your own.",
+  "signs": "A card reader looks modified, a waiter takes your card away from the table, or you get an OTP you didn't request.",
+  "do": "Never share your CVV or OTP. Use virtual cards for online shopping. Check your statements regularly."
+ },
+ {
+  "id": "deepfake",
+  "cat": "Attacks",
+  "title": "Decoding Deepfake",
+  "what": "AI-generated video or audio that makes it look and sound like a real person saying or doing something they never did.",
+  "signs": "A video of a politician saying something crazy, a celebrity promoting a scam, or a boss asking for an urgent money transfer over video.",
+  "do": "Look for unnatural blinking, weird lighting, or mismatched audio. Verify with the person through another channel."
+ },
+ {
+  "id": "device-security",
+  "cat": "Devices and accounts",
+  "title": "Device Security",
+  "what": "Keeping your phone, laptop, and tablet safe from malware, theft, and unauthorized access.",
+  "signs": "Slow performance, unknown apps, overheating, or a device that turns on by itself.",
+  "do": "Use screen locks, install updates, use antivirus, and avoid downloading apps from outside official stores."
+ },
+ {
+  "id": "dop-act",
+  "cat": "Privacy and law",
+  "title": "Digital Personal Data Protection Act",
+  "what": "India's law that gives citizens the right to protect their personal data and requires companies to handle it responsibly.",
+  "signs": "Companies asking for too much personal data or sending spam without consent.",
+  "do": "Know your rights. You can ask companies to delete your data or stop using it for marketing."
+ },
+ {
+  "id": "ddos",
+  "cat": "Attacks",
+  "title": "Distributed Denial of Services (DDoS)",
+  "what": "Overloading a website or server with fake traffic so that real users cannot access it.",
+  "signs": "A website suddenly becomes very slow or goes offline, often during a big event.",
+  "do": "As a user, wait and try later. If you run a website, use DDoS protection services like Cloudflare."
+ },
+ {
+  "id": "dumpster-diving",
+  "cat": "Attacks",
+  "title": "Dumpster Diving",
+  "what": "Scammers going through your trash to find bank statements, bills, or documents that contain personal information.",
+  "signs": "Throwing away bank statements, old hard drives, or letters with your address intact.",
+  "do": "Shred documents with personal info. Wipe hard drives before throwing them out."
+ },
+ {
+  "id": "email-security",
+  "cat": "Devices and accounts",
+  "title": "E-mail Security",
+  "what": "Protecting your email account, which is the key to resetting passwords for all your other accounts.",
+  "signs": "Emails with bad grammar, strange attachments, or urgent demands for money.",
+  "do": "Use a strong password and 2FA. Never click suspicious links. Verify the sender's actual email address."
+ },
+ {
+  "id": "easy-task-scam",
+  "cat": "Jobs and relationships",
+  "title": "Earn Big from Easy Tasks Scam",
+  "what": "Scammers offer jobs that involve liking videos, reviewing hotels, or completing surveys for high pay, but then demand a 'deposit' or 'fee' to unlock more tasks.",
+  "signs": "Jobs that pay ₹500 for watching a 10-second video, requests to join a Telegram group, or demands to pay to withdraw earnings.",
+  "do": "Legitimate jobs pay you; they never ask for money upfront. Block and report such messages."
+ },
+ {
+  "id": "emergency-sos",
+  "cat": "Personal safety",
+  "title": "Emergency SOS",
+  "what": "Features on your phone that let you quickly call for help or alert emergency contacts in a dangerous situation.",
+  "signs": "Not knowing how to use your phone's SOS feature in an emergency.",
+  "do": "Learn your phone's SOS shortcut (e.g., pressing the power button 5 times). Install safety apps like 112 India."
+ },
+ {
+  "id": "employment-scams",
+  "cat": "Jobs and relationships",
+  "title": "Employment Scams",
+  "what": "Fake job offers designed to steal money or personal information.",
+  "signs": "Job offers without an interview, demands for a fee for 'training' or 'laptops', or communications only over WhatsApp.",
+  "do": "Research the company. Never pay for a job. Verify the recruiter on LinkedIn or the official website."
+ },
+ {
+  "id": "fake-loan-apps",
+  "cat": "Payments",
+  "title": "Fake Loan Apps",
+  "what": "Unregulated apps that offer instant loans but charge outrageous interest and harass users by accessing their contacts and photos.",
+  "signs": "Instant approval without paperwork, requesting permissions for contacts and gallery, and threatening calls to your family.",
+  "do": "Only use RBI-approved apps. Never grant contact or gallery permissions to loan apps. Report to police if harassed."
+ },
+ {
+  "id": "fake-tech-support",
+  "cat": "Calls and impersonation",
+  "title": "Fake Tech Support",
+  "what": "Scammers calling pretending to be from Microsoft or Apple, claiming your device has a virus and asking for remote access.",
+  "signs": "Pop-ups saying your computer is infected with a phone number, calls claiming your Windows is hacked, or asking to install AnyDesk.",
+  "do": "Tech companies never call you about a virus. Do not install remote access apps for unknown callers. Hang up."
+ },
+ {
+  "id": "fake-job-offers",
+  "cat": "Jobs and relationships",
+  "title": "Fake Job Offers",
+  "what": "Scammers offer fake work-from-home jobs or overseas jobs, then steal your documents or ask for money for visas.",
+  "signs": "Interviews over Telegram, demands for a deposit, or job offers that seem too good to be true.",
+  "do": "Check the company's website. Cross-check the HR's email. Never share your passport copy until verified."
+ },
+ {
+  "id": "family-arrest-scam",
+  "cat": "Calls and impersonation",
+  "title": "Family Member Arrested Scam",
+  "what": "A caller pretends your child or relative has been arrested or hospitalized and demands urgent money.",
+  "signs": "A caller crying or sounding distressed, a demand for immediate money via UPI, or instructions to stay on the phone and not tell anyone.",
+  "do": "Hang up and call your relative directly. Ask for the police station's contact number and verify. Never pay."
+ },
+ {
+  "id": "ghibli-ai",
+  "cat": "Attacks",
+  "title": "Ghibli AI Art Hidden Threats",
+  "what": "Using AI tools that mimic famous art styles to create deepfakes or steal personal images, often hiding malware in the process.",
+  "signs": "Apps asking for full photo gallery access just to apply an art filter, or links promising 'free Ghibli art' but requiring a download.",
+  "do": "Only use reputable AI tools. Never grant full gallery access to unknown apps. Check the permissions before installing."
+ },
+ {
+  "id": "hacking",
+  "cat": "Attacks",
+  "title": "Hacking",
+  "what": "Unauthorized access to a computer system or network to steal data, install malware, or cause damage.",
+  "signs": "Account passwords suddenly change, unknown devices logged into your accounts, or your device acting strangely.",
+  "do": "Use strong, unique passwords for every account. Enable 2FA. Keep your operating system and apps updated."
+ },
+ {
+  "id": "heavy-discount",
+  "cat": "Payments",
+  "title": "Heavy Discount Scams",
+  "what": "Fake ads offering massive discounts on expensive items like phones or laptops, but taking your money and never shipping the product.",
+  "signs": "Prices that are 80-90% off retail, sellers demanding payment via UPI to a personal account, or no return policy.",
+  "do": "If the deal is too good to be true, it is. Only buy from verified sellers on official platforms. Use secure payment methods."
+ },
+ {
+  "id": "hoaxing",
+  "cat": "Attacks",
+  "title": "Hoaxing",
+  "what": "Spreading false information or fake warnings (like 'a virus will delete all your files') to cause panic or trick people into taking harmful actions.",
+  "signs": "Urgent forwarded messages on WhatsApp warning about a new virus or government rule.",
+  "do": "Verify news on official government websites or fact-checking sites. Do not forward unverified messages."
+ },
+ {
+  "id": "honey-trap",
+  "cat": "Jobs and relationships",
+  "title": "Honey Trap",
+  "what": "Using fake romantic or sexual attraction to lure someone into a trap, often to blackmail them or steal sensitive information.",
+  "signs": "A very attractive stranger messaging you out of nowhere, quickly asking for intimate photos or moving the chat to a private app.",
+  "do": "Be extremely cautious of strangers online. Never share intimate images or sensitive information with people you haven't met."
+ },
+ {
+  "id": "identity-theft",
+  "cat": "Privacy and law",
+  "title": "Identity Theft",
+  "what": "Stealing someone's personal information (like Aadhaar, PAN, or bank details) to commit fraud in their name.",
+  "signs": "Getting calls for loans you didn't apply for, receiving unknown credit card bills, or your KYC being rejected unexpectedly.",
+  "do": "Never share your Aadhaar or PAN without verifying the receiver. Check your credit report regularly."
+ },
+ {
+  "id": "internet-addiction",
+  "cat": "Personal safety",
+  "title": "Internet Addiction",
+  "what": "Compulsive use of the internet that interferes with daily life, causing sleep issues, anxiety, and social isolation.",
+  "signs": "Losing track of time online, feeling anxious when offline, or neglecting real-life responsibilities.",
+  "do": "Set screen time limits. Take regular digital detoxes. Use apps to track and limit your usage."
+ },
+ {
+  "id": "investment-scams",
+  "cat": "Payments",
+  "title": "Investment Scams",
+  "what": "Fake investment schemes promising high returns (like crypto, stocks, or trading) that are actually Ponzi schemes or outright theft.",
+  "signs": "Promises of guaranteed returns, pressure to invest quickly, or trading apps controlled by the scammer.",
+  "do": "Check if the platform is registered with SEBI or RBI. Never invest based on WhatsApp group recommendations."
+ },
+ {
+  "id": "kyc-frauds",
+  "cat": "Payments",
+  "title": "KYC Frauds",
+  "what": "Scammers posing as bank officials asking you to update your KYC via a link or app, which actually steals your data.",
+  "signs": "Messages threatening account suspension if you don't update KYC, or links to fake bank websites.",
+  "do": "KYC is only updated in the official bank app or at the branch. Never click links in SMS to update KYC."
+ },
+ {
+  "id": "loan-frauds",
+  "cat": "Payments",
+  "title": "Loan Scams or Frauds",
+  "what": "Scammers offering instant loans but charging hidden fees or threatening you with extortion after you provide your contact list.",
+  "signs": "Instant loan approvals without documentation, requests for processing fees via UPI, and apps demanding contact access.",
+  "do": "Only use RBI-registered lenders. Never pay upfront fees for a loan. Report harassment to the police immediately."
+ },
+ {
+  "id": "lottery-frauds",
+  "cat": "Payments",
+  "title": "Lottery Frauds",
+  "what": "Scammers claim you won a lottery or prize, but you must pay a 'processing fee' or 'tax' to claim it.",
+  "signs": "A message saying you won a lottery you never entered, or asking for bank details to transfer the prize.",
+  "do": "You cannot win a lottery you didn't play. Never pay to claim a prize. Block and report the sender."
+ },
+ {
+  "id": "malware",
+  "cat": "Attacks",
+  "title": "Malware",
+  "what": "Malicious software (viruses, worms, trojans) designed to damage or gain unauthorized access to your device.",
+  "signs": "Slow device performance, frequent crashes, pop-ups, or unknown apps installing themselves.",
+  "do": "Install antivirus software. Don't download files from untrusted sources. Keep your OS updated."
+ },
+ {
+  "id": "mobile-app-permissions",
+  "cat": "Devices and accounts",
+  "title": "Managing Mobile App Permissions",
+  "what": "Controlling what data (camera, microphone, contacts, location) an app is allowed to access.",
+  "signs": "A simple game requesting access to contacts or SMS, or apps tracking your location constantly.",
+  "do": "Review app permissions in settings. Allow only what the app genuinely needs. Revoke unnecessary permissions."
+ },
+ {
+  "id": "app-installation",
+  "cat": "Devices and accounts",
+  "title": "Mobile App Installation Security",
+  "what": "Ensuring the apps you install are safe and not malicious.",
+  "signs": "Downloading apps from unofficial third-party sites or APK files sent via WhatsApp.",
+  "do": "Only download from Google Play Store or Apple App Store. Check reviews and developer name before installing."
+ },
+ {
+  "id": "mobile-security",
+  "cat": "Devices and accounts",
+  "title": "Mobile Application Security",
+  "what": "Securing the apps on your phone to protect your data and privacy.",
+  "signs": "Apps asking for excessive permissions, or apps not updated for a long time.",
+  "do": "Keep apps updated, use app lock features, and uninstall apps you no longer use."
+ },
+ {
+  "id": "device-security-mobile",
+  "cat": "Devices and accounts",
+  "title": "Mobile Device Security",
+  "what": "Protecting your smartphone from theft, hacking, and unauthorized access.",
+  "signs": "No screen lock, outdated OS, or connecting to unsecured public Wi-Fi.",
+  "do": "Use a strong PIN or biometric lock. Enable 'Find My Device'. Keep your phone's software updated."
+ },
+ {
+  "id": "mistake-scam",
+  "cat": "Payments",
+  "title": "Money Sent by Mistake Scam",
+  "what": "A scammer 'accidentally' transfers money to you, then asks you to return it. Once you return it, the original transaction is reversed, and you lose your money.",
+  "signs": "A stranger calling claiming they transferred money by mistake and asking you to send it back via UPI.",
+  "do": "Do not send money back directly. Tell them to contact their bank. Contact your bank to reverse the transaction."
+ },
+ {
+  "id": "nfc-security",
+  "cat": "Payments",
+  "title": "NFC and Wi-Fi Enabled Cards",
+  "what": "Cards that allow contactless payments. Scammers can use skimmers to read card details from a short distance.",
+  "signs": "Unauthorized transactions or someone standing very close to your wallet in a crowd.",
+  "do": "Use RFID-blocking wallets. Turn off NFC on your phone when not in use. Monitor bank statements."
+ },
+ {
+  "id": "online-banking",
+  "cat": "Payments",
+  "title": "Online Banking Security",
+  "what": "Protecting your bank account when using net banking or mobile banking apps.",
+  "signs": "Using public Wi-Fi for banking, clicking links in emails claiming to be from your bank, or sharing OTPs.",
+  "do": "Use the official bank app. Avoid public Wi-Fi for banking. Always use 2FA. Check your account regularly."
+ },
+ {
+  "id": "child-pornography",
+  "cat": "Privacy and law",
+  "title": "Online Child Pornography",
+  "what": "Illegal and harmful content involving minors. Consuming, sharing, or possessing it is a serious crime.",
+  "signs": "Being asked to share or view such content online.",
+  "do": "Report immediately to the cyber police at cybercrime.gov.in. Do not share or save any such content."
+ },
+ {
+  "id": "dating-frauds",
+  "cat": "Jobs and relationships",
+  "title": "Online Dating Frauds",
+  "what": "Scammers create fake profiles on dating apps to build trust and then ask for money or gifts.",
+  "signs": "The person refuses to video call, quickly declares love, or asks for money for an emergency or visa.",
+  "do": "Never send money to someone you haven't met. Video call early. Report fake profiles to the app."
+ },
+ {
+  "id": "doxxing",
+  "cat": "Privacy and law",
+  "title": "Online Doxxing",
+  "what": "Publishing someone's private information (address, phone number, workplace) online without their consent, often to harass them.",
+  "signs": "Receiving threats or strange packages, or finding your details posted on public forums.",
+  "do": "Limit what you share on social media. Use privacy settings. Report doxxing to the platform and police."
+ },
+ {
+  "id": "online-gaming",
+  "cat": "Personal safety",
+  "title": "Online Gaming",
+  "what": "Playing games online can expose you to scams, cyberbullying, and account theft.",
+  "signs": "Unknown players asking for personal details, in-game scams offering free items, or harassment in chat.",
+  "do": "Don't share personal info. Use a strong password for your gaming account. Enable parental controls if needed."
+ },
+ {
+  "id": "online-grooming",
+  "cat": "Personal safety",
+  "title": "Online Grooming",
+  "what": "Adults building fake trust with minors online to sexually abuse or exploit them.",
+  "signs": "Strangers trying to isolate a child, asking them to keep secrets, or asking for photos.",
+  "do": "Parents should monitor children's online activity. Teach kids to never talk to strangers online. Report to police."
+ },
+ {
+  "id": "matrimonial-frauds",
+  "cat": "Jobs and relationships",
+  "title": "Online Matrimonial Frauds",
+  "what": "Scammers create fake matrimonial profiles to cheat people out of money or commit identity theft.",
+  "signs": "Profiles with vague details, requests for money for 'visa' or 'medical bills' before marriage, or refusal to meet.",
+  "do": "Verify the person's background. Never send money to someone you haven't met in person."
+ },
+ {
+  "id": "morphing",
+  "cat": "Personal safety",
+  "title": "Online Morphing",
+  "what": "Using photo-editing tools to create fake, often explicit, images of someone to blackmail or harass them.",
+  "signs": "Receiving threats with morphed photos or someone demanding money to not share them.",
+  "do": "Do not pay. Report to police. Keep your photos private and avoid sharing intimate images online."
+ },
+ {
+  "id": "predators",
+  "cat": "Personal safety",
+  "title": "Online Predators",
+  "what": "Adults who use the internet to befriend and exploit vulnerable children or teenagers.",
+  "signs": "Adults pretending to be teens, trying to meet up secretly, or asking for inappropriate photos.",
+  "do": "Teach children to never meet online friends. Report suspicious accounts to the platform and police."
+ },
+ {
+  "id": "online-shopping",
+  "cat": "Payments",
+  "title": "Online Shopping",
+  "what": "Buying goods online can expose you to fake stores, stolen card data, and non-delivery frauds.",
+  "signs": "Websites with suspiciously low prices, no contact information, or asking for payment via UPI only.",
+  "do": "Shop on trusted websites. Use a credit card or secure payment method. Check reviews before buying."
+ },
+ {
+  "id": "pan-upgrade",
+  "cat": "Payments",
+  "title": "PAN Upgrade Scam",
+  "what": "Scammers send fake messages claiming your PAN needs an urgent upgrade or linking, with a link to steal your data.",
+  "signs": "SMS saying PAN will be blocked if not updated, with a suspicious link.",
+  "do": "Only update PAN on the official Income Tax website. Never click links in SMS."
+ },
+ {
+  "id": "passport-fraud",
+  "cat": "Privacy and law",
+  "title": "Passport Fraud",
+  "what": "Stealing someone's passport details to commit identity theft or illegal immigration.",
+  "signs": "Calls asking for passport copies for fake visa processing, or emails claiming your passport is on hold.",
+  "do": "Never share passport copies on unsecured platforms. Verify the agency before applying for a visa."
+ },
+ {
+  "id": "password-security",
+  "cat": "Devices and accounts",
+  "title": "Password Security",
+  "what": "Using strong, unique passwords to protect your accounts from being hacked.",
+  "signs": "Using the same password everywhere, or keeping passwords in a notepad.",
+  "do": "Use a password manager. Create long passphrases. Enable 2FA wherever possible."
+ },
+ {
+  "id": "pdf-scams",
+  "cat": "Attacks",
+  "title": "PDF Scams",
+  "what": "Malicious PDF files that install malware or contain phishing links when opened.",
+  "signs": "Receiving a PDF from an unknown sender, or a PDF that asks you to click a link to view it.",
+  "do": "Don't open PDFs from unknown sources. Keep your PDF reader updated."
+ },
+ {
+  "id": "pension-frauds",
+  "cat": "Payments",
+  "title": "Pension Frauds",
+  "what": "Scammers target senior citizens with fake calls about pension updates or life certificates, tricking them into sharing bank details.",
+  "signs": "Calls claiming your pension is stopped, or asking for Aadhaar and bank details to 'verify' your account.",
+  "do": "Verify such calls with the official pension office. Never share bank details over the phone."
+ },
+ {
+  "id": "pig-butchering",
+  "cat": "Jobs and relationships",
+  "title": "Pig Butchering Scam",
+  "what": "A long-term scam where criminals build a relationship with you online, then convince you to invest in a fake crypto or trading platform.",
+  "signs": "A friendly stranger online who teaches you how to trade and shows off their 'profits', then asks you to invest.",
+  "do": "Never invest through someone you met online. Verify the trading platform with SEBI/RBI."
+ },
+ {
+  "id": "polymorphic-malware",
+  "cat": "Attacks",
+  "title": "Polymorphic Malware",
+  "what": "Malware that constantly changes its code to evade detection by antivirus software.",
+  "signs": "Frequent pop-ups, unknown programs running, or antivirus getting disabled automatically.",
+  "do": "Keep your antivirus and OS updated. Use a reputable security suite with real-time protection."
+ },
+ {
+  "id": "pretexting",
+  "cat": "Attacks",
+  "title": "Pretexting and Impersonation",
+  "what": "Creating a fake scenario (a pretext) to trick you into sharing information, like pretending to be your boss or a bank official.",
+  "signs": "Calls from someone claiming to be your boss asking for a gift card, or a bank asking for your password.",
+  "do": "Verify the person's identity through a different channel. Never share sensitive info on unsolicited calls."
+ },
+ {
+  "id": "qr-payments",
+  "cat": "Payments",
+  "title": "QR Code Payments",
+  "what": "Scanning QR codes to pay someone. Scammers can replace the merchant's QR code with their own.",
+  "signs": "QR code stickers pasted over the original at a shop, or scanning a QR code to 'receive' money.",
+  "do": "Verify the merchant's name on the app before paying. QR codes are for sending money, not receiving."
+ },
+ {
+  "id": "qr-scams",
+  "cat": "Payments",
+  "title": "QR Code Scams",
+  "what": "Scammers send fake QR codes via WhatsApp or email, claiming you need to scan it to receive money or verify your account.",
+  "signs": "Someone asking you to scan a QR code on WhatsApp to receive a payment.",
+  "do": "Scanning a QR code always deducts money. Never scan codes sent by strangers."
+ },
+ {
+  "id": "rent-account",
+  "cat": "Payments",
+  "title": "Rent an Account Scam",
+  "what": "Scammers pay you to use your bank account to launder money. You become an accomplice in a crime.",
+  "signs": "Job offers to 'process payments' or 'rent your bank account' for a commission.",
+  "do": "Never let anyone use your bank account. It is illegal and you will be held responsible."
+ },
+ {
+  "id": "revenge-porn",
+  "cat": "Personal safety",
+  "title": "Revenge Pornography",
+  "what": "Sharing someone's intimate images without their consent, often after a breakup, to shame or harass them.",
+  "signs": "Threats to share your private photos, or finding them posted online.",
+  "do": "Report to the police immediately. Use platform tools to get the content removed. Do not share intimate images."
+ },
+ {
+  "id": "romance-scams",
+  "cat": "Jobs and relationships",
+  "title": "Romance Scams",
+  "what": "Scammers fake a romantic relationship online to gain your trust and then ask for money.",
+  "signs": "Someone who declares love very quickly, avoids video calls, and always has a sob story to ask for money.",
+  "do": "Never send money to someone you haven't met. Reverse image search their photos to check for fake profiles."
+ },
+ {
+  "id": "scareware",
+  "cat": "Attacks",
+  "title": "Scareware",
+  "what": "Fake antivirus pop-ups or warnings designed to scare you into paying for unnecessary software or clicking malicious links.",
+  "signs": "Pop-ups saying 'Your device is infected with 5 viruses!', or flashing red screens with a phone number.",
+  "do": "Do not click the pop-up. Close the browser. Run a scan with your real antivirus software."
+ },
+ {
+  "id": "facebook-security",
+  "cat": "Devices and accounts",
+  "title": "Security and Privacy for Facebook",
+  "what": "Protecting your Facebook account from hacks and your personal information from being misused.",
+  "signs": "Friend requests from strangers, apps requesting permissions, or unknown logins.",
+  "do": "Use 2FA. Set your profile to private. Review app permissions regularly."
+ },
+ {
+  "id": "wearables",
+  "cat": "Devices and accounts",
+  "title": "Security Awareness on Wearable Gadgets",
+  "what": "Smartwatches and fitness trackers collect health data and connect to your phone, making them a security risk if not secured.",
+  "signs": "Lack of PIN on your smartwatch, or connecting to unknown Bluetooth devices.",
+  "do": "Set a PIN on your wearable. Keep its software updated. Turn off Bluetooth when not in use."
+ },
+ {
+  "id": "sim-cloning",
+  "cat": "Devices and accounts",
+  "title": "SIM Cloning",
+  "what": "Criminals copy your SIM card to intercept your calls and OTPs.",
+  "signs": "Your phone suddenly loses network, or you receive alert messages for services you didn't request.",
+  "do": "Contact your telecom operator immediately if you lose network. Use an eSIM if possible."
+ },
+ {
+  "id": "smishing",
+  "cat": "Attacks",
+  "title": "Smishing",
+  "what": "Phishing attacks via SMS. Scammers send fake texts pretending to be from a bank or delivery company.",
+  "signs": "Texts with suspicious links, a sense of urgency, or asking for personal info.",
+  "do": "Do not click links in SMS. Contact the official service provider directly."
+ },
+ {
+  "id": "social-engineering",
+  "cat": "Attacks",
+  "title": "Social Engineering",
+  "what": "Manipulating people into giving up confidential information by exploiting human psychology (fear, curiosity, helpfulness).",
+  "signs": "Someone creating urgency, name-dropping, or pretending to be an authority figure.",
+  "do": "Take a moment to think. Verify the person's identity. Never share info under pressure."
+ },
+ {
+  "id": "social-media-addiction",
+  "cat": "Personal safety",
+  "title": "Social Media Addiction",
+  "what": "Excessive use of social media that negatively impacts mental health and real-life relationships.",
+  "signs": "Scrolling for hours, feeling anxious without checking your phone, or comparing yourself to others.",
+  "do": "Set daily usage limits. Turn off non-essential notifications. Take regular breaks."
+ },
+ {
+  "id": "social-media-features",
+  "cat": "Devices and accounts",
+  "title": "Social Media and its Features",
+  "what": "Understanding how platforms work (privacy settings, tagging, geolocation) to stay safe.",
+  "signs": "Sharing your location publicly, or accepting friend requests from unknown people.",
+  "do": "Review your privacy settings. Turn off location tags. Be careful who you accept as a friend."
+ },
+ {
+  "id": "social-media-frauds",
+  "cat": "Attacks",
+  "title": "Social Media Frauds (fake survey/quiz/offers)",
+  "what": "Quizzes or surveys that ask for personal info, or fake offers promising free gifts if you share the post.",
+  "signs": "Quizzes asking for your pet's name (common password reset question), or free iPhone giveaways.",
+  "do": "Don't share personal info on quizzes. Verify giveaways on official pages."
+ },
+ {
+  "id": "spear-phishing",
+  "cat": "Attacks",
+  "title": "Spear Phishing",
+  "what": "Highly targeted phishing attacks that use personal information about you to appear legitimate.",
+  "signs": "An email from a colleague referencing a real project, but the email domain is slightly different.",
+  "do": "Always verify the sender's email address. Verify any requests for money or data through a phone call."
+ },
+ {
+  "id": "spying",
+  "cat": "Attacks",
+  "title": "Spying",
+  "what": "Using spyware to secretly monitor someone's location, messages, or calls.",
+  "signs": "Battery draining fast, unusual data usage, or someone knowing things they shouldn't.",
+  "do": "Scan for spyware. Check app permissions. Use secure messaging apps."
+ },
+ {
+  "id": "stock-trade",
+  "cat": "Payments",
+  "title": "Stock Trade Scam",
+  "what": "Fake trading apps or groups that guarantee high returns on stocks but are actually stealing your money.",
+  "signs": "Being added to a WhatsApp group with 'experts' showing fake profits, or pressure to invest fast.",
+  "do": "Only use SEBI-registered brokers. Don't trust anyone guaranteeing returns."
+ },
+ {
+  "id": "summer-vacation",
+  "cat": "Payments",
+  "title": "Summer Vacation Scams",
+  "what": "Fake holiday packages or rental properties that take your deposit and disappear.",
+  "signs": "Prices that are too low for the season, sellers who refuse to show the property, or demanding advance payment.",
+  "do": "Verify the travel agency. Pay through secure channels with buyer protection. Read reviews."
+ },
+ {
+  "id": "tailgating",
+  "cat": "Attacks",
+  "title": "Tailgating",
+  "what": "Gaining physical access to a restricted area by following an authorized person through a door.",
+  "signs": "Someone without an ID badge asking you to hold the door open.",
+  "do": "Never let unauthorized people into secure areas. Report suspicious people to security."
+ },
+ {
+  "id": "tech-support",
+  "cat": "Calls and impersonation",
+  "title": "Tech Support Scams",
+  "what": "Scammers call claiming to be from Microsoft or Apple support, saying your computer has a virus and asking for remote access.",
+  "signs": "Pop-ups saying 'Call this number to fix your PC', or calls about a virus you didn't report.",
+  "do": "Never call a number from a pop-up. Tech support will never call you unexpectedly."
+ },
+ {
+  "id": "call-merge-otp",
+  "cat": "Calls and impersonation",
+  "title": "The Call Merge OTP Scam",
+  "what": "Scammers use call merging to trick the bank's automated IVR system into thinking you are authorizing a transaction, while you think you are just checking your account balance.",
+  "signs": "A caller asks you to press some numbers to 'verify' your account or check a balance.",
+  "do": "Do not press numbers on your keypad during a live call with a stranger. Hang up and call the bank yourself."
+ },
+ {
+  "id": "trolling",
+  "cat": "Personal safety",
+  "title": "Trolling",
+  "what": "Posting inflammatory or offensive comments online to provoke a reaction or harass someone.",
+  "signs": "Receiving hate comments or people trying to start arguments online.",
+  "do": "Do not engage with trolls. Block and report them. Protect your peace."
+ },
+ {
+  "id": "upi",
+  "cat": "Payments",
+  "title": "Unified Payment Interface (UPI)",
+  "what": "A real-time payment system in India. Fraudsters exploit UPI by sending fake payment requests or QR codes.",
+  "signs": "Someone asking you to approve a 'collect request' to receive money, or scanning a QR code to receive money.",
+  "do": "Remember: You never enter a PIN to receive money. Reject all unknown collect requests."
+ },
+ {
+  "id": "usb-security",
+  "cat": "Devices and accounts",
+  "title": "USB Storage Device Security",
+  "what": "USB drives can carry malware that infects your computer as soon as you plug them in.",
+  "signs": "Finding a random USB drive, or getting one as a 'free gift'.",
+  "do": "Never plug in unknown USB drives. Scan any USB with antivirus before opening files."
+ },
+ {
+  "id": "vishing",
+  "cat": "Calls and impersonation",
+  "title": "Vishing Attacks",
+  "what": "Voice phishing: phone calls where scammers use social engineering to steal your financial information.",
+  "signs": "A call from a bank asking you to verify your PIN, or a recorded voice demanding urgent action.",
+  "do": "Hang up and call the official bank number. Never share PIN or OTP over the phone."
+ },
+ {
+  "id": "voice-cloning",
+  "cat": "Attacks",
+  "title": "Voice Cloning Scam",
+  "what": "Using AI to copy a family member's voice and call you pretending to be in trouble, demanding money.",
+  "signs": "A panicked phone call from a 'child' or 'relative' asking for urgent money and telling you to not tell anyone.",
+  "do": "Ask a security question only they would know. Hang up and call them directly on their number."
+ },
+ {
+  "id": "whaling",
+  "cat": "Attacks",
+  "title": "Whaling",
+  "what": "Spear phishing specifically aimed at high-profile targets like executives, to steal sensitive data or authorize large payments.",
+  "signs": "An email from the 'CEO' asking you to urgently buy gift cards or transfer money.",
+  "do": "Verify through a different channel. Set up approval processes for financial transfers."
+ },
+ {
+  "id": "wifi-security",
+  "cat": "Devices and accounts",
+  "title": "Wi-Fi Security",
+  "what": "Protecting your home Wi-Fi from unauthorized access, and avoiding public Wi-Fi risks.",
+  "signs": "Your Wi-Fi password is weak, or you use public Wi-Fi for banking without a VPN.",
+  "do": "Use a strong Wi-Fi password (WPA2/WPA3). Use a VPN on public Wi-Fi. Hide your network SSID."
+ }
+]

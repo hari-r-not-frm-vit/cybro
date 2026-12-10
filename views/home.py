@@ -4,6 +4,7 @@ import json
 from datetime import date
 from pathlib import Path
 import streamlit as st
+from frontend.translate import t
 from core import daily, track, xp, badges
 from news import service, rank
 from frontend.components import hero, section, stats, feature, ticker, card
@@ -13,7 +14,7 @@ D = Path(__file__).resolve().parent.parent / "data"
 
 def load(name):
     try:
-        return json.loads((D / name).read_text(encoding="utf-8"))
+        return json.loads((D / name).read_text(encoding="utf-8")
     except Exception:
         return []
 
@@ -22,10 +23,10 @@ def news_items():
     return service.refresh()
 
 FEATS = [
-    ("scanner", "Scam Scanner", "Paste a suspicious message. Get a risk score and every red flag explained.", "views/scanner.py"),
-    ("inbox", "Inbox Simulator", "Spot the phishing email. Practice on realistic fictional inboxes.", "views/inbox_sim.py"),
-    ("password", "Password Check", "Test password strength locally. Nothing saved or sent.", "views/password.py"),
-    ("shield", "India Scam Shield", "UPI, KYC, challan, digital arrest. Learn how each scam works.", "views/scam_shield.py"),
+    ("scanner", t("Scam Scanner"), "Paste a suspicious message. Get a risk score and every red flag explained.", "views/scanner.py"),
+    ("inbox", t("Inbox Simulator"), "Spot the phishing email. Practice on realistic fictional inboxes.", "views/inbox_sim.py"),
+    ("password", t("Password Check"), "Test password strength locally. Nothing saved or sent.", "views/password.py"),
+    ("shield", t("India Scam Shield"), "UPI, KYC, challan, digital arrest. Learn how each scam works.", "views/scam_shield.py"),
     ("quiz", "Quiz", "Test yourself and earn XP, levels and badges.", "views/quiz.py"),
     ("report", "Report Fraud", "Lost money? Exact steps and official channels. Call 1930.", "views/report.py"),
 ]
@@ -52,7 +53,7 @@ stats([(lv["level"], "Level"), (x, "XP"), (len(recs), "Activities"),
        (len(badges.earned(recs)), "Badges")])
 st.progress(lv["pct"])
 if u["guest"]:
-    st.info("Guest mode: progress is lost when the tab closes.")
+    st.info(t("Guest mode: progress is lost when the tab closes."))
 
 done_today = daily.ref(daily.today()) in track.refs(u, "daily")
 if not st.session_state.get("daily_seen"):
@@ -62,7 +63,7 @@ if not st.session_state.get("daily_seen"):
 if not done_today and st.button("🎯 Take today's challenge (+20 XP)", type="primary"):
     daily_dialog()
 
-section("Your toolkit", "Pick a tool and start")
+section(t("Your toolkit"), t("Pick a tool and start"))
 for row in range(0, len(FEATS), 3):
     cols = st.columns(3)
     for col, (ic, t, d, pg) in zip(cols, FEATS[row:row + 3]):
@@ -85,7 +86,7 @@ if tips:
 
 stt = [s for s in load("stats.json")
        if isinstance(s, dict) and s.get("verified")
-       and str(s.get("url", "")).startswith("https://")]
+       and str(s.get("url", "").startswith("https://")]
 if stt:
     section("Statistics")
     for s in stt:

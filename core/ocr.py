@@ -50,5 +50,20 @@ def extract(data):
         text = pytesseract.image_to_string(img, config="--psm 6", timeout=30)
     except Exception as e:
         return None, "Could not read the image: " + type(e).__name__ + " " + str(e)[:120]
-    text = pytesseract.image_to_string(img, config="--psm 6", timeout=30).strip()[:MAX_CHARS]
+                 # 1. Make the image larger (upscale 2x) for better OCR on small text
+        w, h = img.size
+        img = img.resize((w * 2, h * 2), Image.Resampling.LANCZOS)
+        
+        # 2. Convert to grayscale (removes the dark blue background)
+        img = img.convert("L")
+        
+        # 3. Invert colors if it's a dark mode screenshot (dark background -> white)
+        # This checks the average brightness. If it's dark, it flips it.
+        import numpy as np
+        if np.mean(np.array(img)) < 128:
+            from PIL import ImageOps
+            img = ImageOps.invert(img)
+
+        # 4. Read with Hindi and English
+        text = pytesseract.image_to_string(img, lang="eng+hin", config="--psm 6", timeout=30)
     return (text, None) if text else (None, "No text found in the image.")
