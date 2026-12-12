@@ -14,7 +14,7 @@ D = Path(__file__).resolve().parent.parent / "data"
 
 def load(name):
     try:
-        return json.loads((D / name).read_text(encoding="utf-8")
+        return json.loads((D / name)).read_text(encoding="utf-8")
     except Exception:
         return []
 
