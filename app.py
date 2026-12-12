@@ -11,7 +11,7 @@ theme.inject()
 def gate():
     hero("CYBRO", "Cybersecurity awareness for every Indian. Learn it. Scan it. Stop it.",
          badge="🛡️ WELCOME")
-    _, mid, _ = st.columns([0, 1.6, 1])
+    _, mid, _ = st.columns([1, 2, 1])
     with mid:
         t0, t1, t2 = st.tabs(["Login", "Register", "Guest"])
         with t0:
