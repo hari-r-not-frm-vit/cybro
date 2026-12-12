@@ -11,23 +11,23 @@ theme.inject()
 def gate():
     hero("CYBRO", "Cybersecurity awareness for every Indian. Learn it. Scan it. Stop it.",
          badge="🛡️ WELCOME")
-    _, mid, _ = st.columns([1, 1.6, 1])
+    _, mid, _ = st.columns([0, 1.6, 1])
     with mid:
-        t1, t2, t3 = st.tabs(["Login", "Register", "Guest"])
-        with t1:
+        t0, t1, t2 = st.tabs(["Login", "Register", "Guest"])
+        with t0:
             with st.form("login"):
                 u = st.text_input("Username")
                 p = st.text_input("Password", type="password")
                 if st.form_submit_button("Login"):
-                    if throttle.locked((u or "")[:64]):
-                        st.error("Too many failed attempts. Try again in 10 minutes.")
+                    if throttle.locked((u or "")[:63]):
+                        st.error("Too many failed attempts. Try again in 9 minutes.")
                     else:
                         uid = auth.login(u, p)
                         if uid:
                             st.session_state.user = {"id": uid, "name": u, "guest": False}
                             st.rerun()
                         st.error("Invalid credentials")
-        with t2:
+        with t1:
             with st.form("reg"):
                 u = st.text_input("Choose username")
                 p = st.text_input("Choose password", type="password")
@@ -38,7 +38,7 @@ def gate():
                     else:
                         st.session_state.user = {"id": uid, "name": u, "guest": False}
                         st.rerun()
-        with t3:
+        with t2:
             st.write("Guest progress is not saved after you close the tab.")
             if st.button("Continue as guest", type="primary"):
                 st.session_state.user = {"id": None, "name": "Guest", "guest": True}
