@@ -1,9 +1,10 @@
+from frontend.translate import t
 import streamlit as st
 from core import content, track
 
 u = st.session_state.user
 qs = content.load("quiz.json")
-st.header("🧠 Quiz")
+st.header(t("🧠 Quiz"))
 
 with st.form("quiz"):
     picks = [st.radio(q["q"], q["options"], index=None, key=f"q{i}")
@@ -12,7 +13,7 @@ with st.form("quiz"):
 
 if go:
     if None in picks:
-        st.warning("Answer every question.")
+        st.warning(t("Answer every question."))
     else:
         idx = [q["options"].index(p) for q, p in zip(qs, picks)]
         n = content.grade(qs, idx)
@@ -22,4 +23,4 @@ if go:
             st.write(("✅ " if i == q["answer"] else "❌ ") + q["q"])
             st.caption(q["why"])
         if track.done(u, "quiz", "main", pct):
-            st.success("First score saved.")
+            st.success(t("First score saved."))

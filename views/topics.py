@@ -1,3 +1,4 @@
+from frontend.translate import t
 import streamlit as st
 from core import topics, track
 from frontend.icons import svg
@@ -5,10 +6,10 @@ from frontend.icons import svg
 u = st.session_state.user
 ts = topics.all_topics()
 read = track.refs(u, "topic")
-st.header("📖 ಜಾಗೃತಿ ವಿಷಯಗಳು A-Z")
+st.header(t("📖 ಜಾಗೃತಿ ವಿಷಯಗಳು A-Z"))
 st.caption("CYBRO ಯ ಸ್ವಂತ ಪದಗಳಲ್ಲಿ ಸಣ್ಣ ಪಾಠಗಳು. ಕಾಲ್ಪನಿಕ ಉದಾಹರಣೆಗಳು ಮಾತ್ರ.")
 if not ts:
-    st.warning("No topics found.")
+    st.warning(t("No topics found."))
     st.stop()
 
 c1, c2 = st.columns([2, 1])

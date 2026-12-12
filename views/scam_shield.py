@@ -1,7 +1,8 @@
+from frontend.translate import t
 import streamlit as st
 from core import content
 
-st.header("🛡️ India Scam Shield")
+st.header(t("🛡️ India Scam Shield"))
 st.caption("Educational lessons. Examples are generic, not real incidents.")
 for s in content.load("scams.json"):
     with st.expander(s["title"]):

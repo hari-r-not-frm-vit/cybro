@@ -1,3 +1,4 @@
+from frontend.translate import t
 from datetime import datetime
 import pandas as pd
 import streamlit as st
@@ -10,7 +11,7 @@ def load():
 
 items = load()
 sel = {i["link"]: i for i in items}.get(st.session_state.get("news_sel"))
-st.header("🚨 Incidents")
+st.header(t("🚨 Incidents"))
 
 if sel:
     if st.button("← Back"):
@@ -24,13 +25,13 @@ if sel:
     st.stop()
 
 if not items:
-    st.warning("No news yet: sources unavailable and nothing stored.")
+    st.warning(t("No news yet: sources unavailable and nothing stored."))
     st.stop()
 
 year = datetime.now(rank.IST).year
 df = pd.DataFrame({"Incidents": rank.monthly(items, year)}, index=rank.MONTHS)
 st.subheader(f"Incidents per month, {year}")
-st.bar_chart(df, x_label="Month", y_label="Incidents (news items)", color="#c0183a")
+st.bar_chart(df, x_label=t("Month"), y_label=t("Incidents (news items)"), color="#c0183a")
 st.caption("Counts news items CYBRO has collected. Feeds only give recent items, "
            "so earlier months fill in over time. Top stories are ranked by keyword relevance.")
 

@@ -1,3 +1,4 @@
+from frontend.translate import t
 import streamlit as st
 from core import track, xp, badges
 
@@ -5,9 +6,9 @@ u = st.session_state.user
 recs = track.records(u)
 x = xp.total(recs)
 lv = xp.level(x)
-st.header("🏆 My Progress")
+st.header(t("🏆 My Progress"))
 if u["guest"]:
-    st.info("Guest progress is lost when the tab closes. Register to keep it.")
+    st.info(t("Guest progress is lost when the tab closes. Register to keep it."))
 
 c1, c2 = st.columns(2)
 c1.metric("Level", lv["level"])
@@ -21,7 +22,7 @@ q = [r["score"] for r in recs if r["kind"] == "quiz"]
 st.write(f"Inbox emails: {count('inbox')} | Daily challenges: {count('daily')} | "
          f"Quiz best: {max(q) if q else 'not taken'}")
 
-st.subheader("Badges")
+st.subheader(t("Badges"))
 got = set(badges.earned(recs))
 for bid, name, desc, _ in badges.BADGES:
     st.write(("🏅 **" + name + "**" if bid in got else "🔒 " + name) + f": {desc}")

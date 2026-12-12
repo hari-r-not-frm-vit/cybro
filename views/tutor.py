@@ -1,9 +1,10 @@
+from frontend.translate import t
 import streamlit as st
 from core import topics, tutor
 
-st.header("🤖 AI Tutor")
+st.header(t("🤖 AI Tutor"))
 if not tutor.enabled():
-    st.warning("AI tutor is off. The admin must set ANTHROPIC_API_KEY before starting CYBRO.")
+    st.warning(t("AI tutor is off. The admin must set ANTHROPIC_API_KEY before starting CYBRO."))
     st.stop()
 ts = topics.all_topics()
 if not ts:
@@ -21,7 +22,7 @@ if not hist and st.button("▶ Start lesson", type="primary"):
     prompt = tutor.START
 if prompt:
     if n >= tutor.MAX_MSGS:
-        st.error("Session limit reached. Log out and back in to reset.")
+        st.error(t("Session limit reached. Log out and back in to reset."))
     else:
         with st.spinner("Thinking..."):
             out, err = tutor.ask(t, hist, prompt)

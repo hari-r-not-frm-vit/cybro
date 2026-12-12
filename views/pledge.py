@@ -1,10 +1,11 @@
+from frontend.translate import t
 import streamlit as st
 from core import track
 
 u = st.session_state.user
-st.header("✍️ Cyber Security Pledge")
+st.header(t("✍️ Cyber Security Pledge"))
 if "pledge" in track.refs(u, "pledge"):
-    st.success("You took the pledge. Thank you for staying safe.")
+    st.success(t("You took the pledge. Thank you for staying safe."))
     st.stop()
 PL = ["I will never share my OTP, PIN, CVV or password with anyone.",
       "I will pause and verify before clicking links or installing apps.",

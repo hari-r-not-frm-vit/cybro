@@ -41,11 +41,11 @@ hero("Outsmart every scam.", f"Welcome, {u['name']}. Learn, scan and report cybe
      badge="☠ THINK LIKE AN ATTACKER. DEFEND LIKE A PRO.")
 ticker([i["title"] for i in rank.window(its, "week")[:8]])
 if jagrookta.is_day():
-    st.success("📅 Cyber Jagrookta Diwas today! Share one safety tip with someone.")
+    st.success(t("📅 Cyber Jagrookta Diwas today! Share one safety tip with someone."))
 else:
     st.caption(f"Next Cyber Jagrookta Diwas: {jagrookta.next_day().strftime('%d %b %Y')}")
 if jagrookta.is_day():
-    st.success("📅 Cyber Jagrookta Diwas today! Share one safety tip with someone.")
+    st.success(t("📅 Cyber Jagrookta Diwas today! Share one safety tip with someone."))
 else:
     st.caption(f"Next Cyber Jagrookta Diwas: {jagrookta.next_day().strftime('%d %b %Y')}")
 
@@ -69,7 +69,7 @@ for row in range(0, len(FEATS), 3):
     for col, (ic, t, d, pg) in zip(cols, FEATS[row:row + 3]):
         with col:
             feature(ic, t, d)
-            st.page_link(pg, label="Open →")
+            st.page_link(pg, label=t("Open →"))
 
 section("Top incidents", "Best stories first")
 top = rank.window(its, "week") or rank.window(its, "year")

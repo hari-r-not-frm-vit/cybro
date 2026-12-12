@@ -1,8 +1,9 @@
+from frontend.translate import t
 import streamlit as st
 from core import content, track
 
 u = st.session_state.user
-st.header("📧 Phishing Inbox Simulator")
+st.header(t("📧 Phishing Inbox Simulator"))
 st.caption("All emails are fictional examples, not real incidents.")
 seen = track.refs(u, "inbox")
 

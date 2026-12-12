@@ -1,6 +1,7 @@
+from frontend.translate import t
 import streamlit as st
 
-st.header("🔗 Official Resources")
+st.header(t("🔗 Official Resources"))
 st.caption("External government sites. Type or verify each address yourself before trusting it.")
 L = [("Stay Safe Online (MeitY/ISEA)", "https://www.staysafeonline.in",
       "Videos, brochures, posters and awareness topics."),
@@ -13,4 +14,4 @@ L = [("Stay Safe Online (MeitY/ISEA)", "https://www.staysafeonline.in",
 for n, u, d in L:
     st.link_button(n, u)
     st.caption(d)
-st.info("Emergency: call 1930 if you lost money to online fraud.")
+st.info(t("Emergency: call 1930 if you lost money to online fraud."))
