@@ -86,7 +86,7 @@ if tips:
 
 stt = [s for s in load("stats.json")
        if isinstance(s, dict) and s.get("verified")
-       and str(s.get("url", "").startswith("https://")]
+       and str(s.get("url", "")).startswith("https://")]
 if stt:
     section("Statistics")
     for s in stt:
