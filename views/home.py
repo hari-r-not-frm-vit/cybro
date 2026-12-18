@@ -61,7 +61,7 @@ if not done_today and st.button("🎯 Take today's challenge (+20 XP)", type="pr
 section(t("Your toolkit"), t("Pick a tool and start"))
 for row in range(0, len(FEATS), 3):
     cols = st.columns(3)
-    for col, (ic, t, d, pg) in zip(cols, FEATS[row:row + 3]):
+    for col, (ic, title, desc, pg) in zip(cols, FEATS[row:row + 3]):
         with col:
             feature(ic, title, desc)
             st.page_link(pg, label=t("Open →"))
