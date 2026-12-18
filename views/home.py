@@ -1,5 +1,4 @@
 from core import jagrookta
-from core import jagrookta
 import json
 from datetime import date
 from pathlib import Path
@@ -14,7 +13,7 @@ D = Path(__file__).resolve().parent.parent / "data"
 
 def load(name):
     try:
-        return json.loads((D / name)).read_text(encoding="utf-8")
+        return json.loads((D / name).read_text(encoding="utf-8"))
     except Exception:
         return []
 
@@ -44,10 +43,6 @@ if jagrookta.is_day():
     st.success(t("📅 Cyber Jagrookta Diwas today! Share one safety tip with someone."))
 else:
     st.caption(f"Next Cyber Jagrookta Diwas: {jagrookta.next_day().strftime('%d %b %Y')}")
-if jagrookta.is_day():
-    st.success(t("📅 Cyber Jagrookta Diwas today! Share one safety tip with someone."))
-else:
-    st.caption(f"Next Cyber Jagrookta Diwas: {jagrookta.next_day().strftime('%d %b %Y')}")
 
 stats([(lv["level"], "Level"), (x, "XP"), (len(recs), "Activities"),
        (len(badges.earned(recs)), "Badges")])
@@ -68,7 +63,7 @@ for row in range(0, len(FEATS), 3):
     cols = st.columns(3)
     for col, (ic, t, d, pg) in zip(cols, FEATS[row:row + 3]):
         with col:
-            feature(ic, t, d)
+            feature(ic, title, desc)
             st.page_link(pg, label=t("Open →"))
 
 section("Top incidents", "Best stories first")
