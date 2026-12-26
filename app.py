@@ -50,9 +50,7 @@ if "user" not in st.session_state:
     gate()
 else:
     st.sidebar.markdown("### 🛡️ CYBRO")
-    if "lang" not in st.session_state:
-        st.session_state.lang = "English"
-    st.sidebar.selectbox("Language", ["English", "Kannada"], key="lang")
+
     st.sidebar.write(f"👤 {st.session_state.user['name']}")
     if st.sidebar.button(t("🎯 Daily challenge")):
         popup.daily_dialog()
